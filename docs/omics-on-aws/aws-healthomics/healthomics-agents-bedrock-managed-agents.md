@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Amazon Bedrock Managed Agents와 AgentCore Runtime으로 AWS HealthOmics 워크플로 에이전트 구성하기"
 description: "AWS HealthOmics 워크플로 실행과 결과 보고서 작성을 에이전트 두 개로 나누고, 오래 걸리는 실행을 이벤트로 이어 받는 아키텍처와 시험 환경에서 확인한 범위"
 slug: /omics-on-aws/aws-healthomics/healthomics-agents-bedrock-managed-agents
@@ -16,7 +15,7 @@ customProps:
   contentId: healthomics-agents-bedrock-managed-agents
   locale: ko
   sourceLocale: ko
-  publicationStatus: draft
+  publicationStatus: published
   translationStatus: source
   sectors:
     - healthcare-life-sciences
@@ -40,7 +39,7 @@ customProps:
     - Amazon CloudFront
   maintainers:
     - hmkim
-  lastReviewed: null
+  lastReviewed: "2026-12-09"
 ---
 
 ## 한눈에 보기 {#summary}
