@@ -369,6 +369,15 @@ git diff --check
 
 기존 문서의 경고는 표시될 수 있습니다. 새 문서 또는 수정한 문서에서 `ERROR`가 나오면 PR을 만들기 전에 해결해야 합니다.
 
+개인 포크를 클론한 경우에는 수정하지 않은 영어 번역에서 `TRANSLATED_FROM_UNKNOWN` 오류가 날 수 있습니다. 기존 번역의 `translatedFrom`이 가리키는 원문 커밋 일부가 원본 저장소의 `main`이 아닌 브랜치에만 있고, 포크 클론은 그 브랜치를 받지 않기 때문입니다. 원본 저장소의 모든 브랜치를 가져온 뒤 검증을 다시 실행합니다.
+
+```bash
+REPO_DIR="$HOME/technical-documents"
+cd "$REPO_DIR"
+git remote get-url upstream >/dev/null 2>&1 || git remote add upstream https://github.com/aws-ps-korea-tech/technical-documents.git
+git fetch upstream
+```
+
 ### 9. 로컬 미리보기
 
 ```bash
@@ -623,6 +632,7 @@ CloudFront Function의 서비스 제한은 10KB이며, 저장소 테스트는 90
 | `TRANSLATION_PATH_MISMATCH` | 원문과 번역의 상대 경로를 동일하게 맞춤 |
 | `TRANSLATION_SLUG_MISMATCH` | 원문과 번역의 `slug`를 동일하게 맞춤 |
 | `TRANSLATED_FROM_MISSING` | 원문이 병합된 뒤 실제 커밋 SHA 기록 |
+| `TRANSLATED_FROM_UNKNOWN` | 개인 포크 클론이면 `git fetch upstream`으로 원본 저장소의 브랜치를 가져온 뒤 다시 검증. 그래도 나오면 `translatedFrom`이 실제 원문 커밋인지 확인 |
 | `EXPLICIT_HEADING_IDS_MISSING` | 모든 H2~H6에 같은 `{#shared-id}` 추가 |
 | `AWS_ACCOUNT_ID`, `AWS_ARN`, `AWS_RESOURCE_ID` | 실제 식별자를 일반 자리표시자로 교체 |
 | `AWS_ACCESS_KEY` | 즉시 제거하고 실제 키라면 폐기 |
