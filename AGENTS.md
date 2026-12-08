@@ -246,6 +246,13 @@ npm --prefix infra test
 git diff --check
 ```
 
+In a clone of a personal fork, agents MUST fetch all branches of the canonical repository before validating. Existing translations record `translatedFrom` commits that are reachable only from non-`main` branches of the canonical repository, so a fork clone reports `TRANSLATED_FROM_UNKNOWN` for unchanged files until those branches are fetched.
+
+```bash
+git remote get-url upstream >/dev/null 2>&1 || git remote add upstream https://github.com/aws-ps-korea-tech/technical-documents.git
+git fetch upstream
+```
+
 For a quick language-specific check, agents MAY run:
 
 ```bash
