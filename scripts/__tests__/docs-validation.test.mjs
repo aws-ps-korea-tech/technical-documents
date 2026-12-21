@@ -567,3 +567,79 @@ test('still reports a code block that is never closed', (t) => {
   assert.notEqual(result.status, 0);
   assert.match(result.stdout, /\[UNCLOSED_CODE_FENCE\]/);
 });
+
+function legacyMarkedDocument() {
+  return validFrontMatter('  legacyUnreviewed: true\n').replace(
+    'lastReviewed: "2026-11-06"',
+    'lastReviewed: null',
+  );
+}
+
+test('accepts a Korean slug only on a listed legacy document', (t) => {
+  const root = createProject();
+  t.after(() => fs.rmSync(root, {recursive: true, force: true}));
+  fs.writeFileSync(
+    path.join(root, 'config', 'legacy-docs.json'),
+    '{"version":1,"documents":["docs/korean.md"]}\n',
+  );
+  fs.writeFileSync(
+    path.join(root, 'docs', 'korean.md'),
+    legacyMarkedDocument().replace('/guides/valid-public-guide', '/aws/aws-2/리눅스-머신-실행'),
+  );
+
+  const result = runValidator(root, 'validate-docs.mjs');
+  assert.equal(result.status, 0, result.stdout + result.stderr);
+});
+
+test('rejects a Korean slug on a new document', (t) => {
+  const root = createProject();
+  t.after(() => fs.rmSync(root, {recursive: true, force: true}));
+  fs.writeFileSync(
+    path.join(root, 'docs', 'korean.md'),
+    validFrontMatter().replace('/guides/valid-public-guide', '/guides/한글-주소'),
+  );
+
+  const result = runValidator(root, 'validate-docs.mjs');
+  assert.notEqual(result.status, 0);
+  assert.match(result.stdout, /FRONT_MATTER_SCHEMA/);
+});
+
+test('accepts an unreviewed legacy document that is listed and keeps its warnings as warnings', (t) => {
+  const root = createProject();
+  t.after(() => fs.rmSync(root, {recursive: true, force: true}));
+  fs.writeFileSync(
+    path.join(root, 'config', 'legacy-docs.json'),
+    '{"version":1,"documents":["docs/legacy.md"]}\n',
+  );
+  fs.writeFileSync(
+    path.join(root, 'docs', 'legacy.md'),
+    `${legacyMarkedDocument()}\n![](./missing.png)\n`,
+  );
+
+  const result = runValidator(root, 'validate-docs.mjs');
+  assert.equal(result.status, 0, result.stdout + result.stderr);
+  assert.match(result.stdout, /IMAGE_ALT_MISSING/);
+});
+
+test('rejects the legacy marker on a file that is not in the legacy list', (t) => {
+  const root = createProject();
+  t.after(() => fs.rmSync(root, {recursive: true, force: true}));
+  fs.writeFileSync(path.join(root, 'docs', 'new.md'), legacyMarkedDocument());
+
+  const result = runValidator(root, 'validate-docs.mjs');
+  assert.notEqual(result.status, 0);
+  assert.match(result.stdout, /LEGACY_MARKER_NOT_ALLOWED/);
+});
+
+test('requires a review date for a published document without the legacy marker', (t) => {
+  const root = createProject();
+  t.after(() => fs.rmSync(root, {recursive: true, force: true}));
+  fs.writeFileSync(
+    path.join(root, 'docs', 'undated.md'),
+    validFrontMatter().replace('lastReviewed: "2026-11-06"', 'lastReviewed: null'),
+  );
+
+  const result = runValidator(root, 'validate-docs.mjs');
+  assert.notEqual(result.status, 0);
+  assert.match(result.stdout, /FRONT_MATTER_SCHEMA/);
+});

@@ -93,6 +93,7 @@ Agents MUST ensure:
 - `sourceLocale` identifies the original language.
 - `publicationStatus` and Docusaurus `draft` agree.
 - `lastReviewed` is the date of actual technical review, not an assumed date.
+- Existing documents listed in `config/legacy-docs.json` may carry `legacyUnreviewed: true` with `lastReviewed: null`. Agents MUST NOT add this marker to a new document and MUST NOT invent a review date for a legacy one.
 - `maintainers` names a real GitHub login responsible for the document.
 - `awsServices` uses official AWS service names.
 

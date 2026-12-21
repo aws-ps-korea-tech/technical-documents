@@ -209,7 +209,29 @@ export function hasBaselineException(baseline, projectPath, rule) {
   return Boolean(baseline.exceptions?.[projectPath]?.includes(rule));
 }
 
+// A document marked legacyUnreviewed predates the content rules. It keeps its
+// warnings as warnings, even when its metadata or text changes, until a reviewer
+// removes the marker. config/legacy-docs.json limits which files may carry it.
+export function isLegacyUnreviewed(document) {
+  return document.data?.customProps?.legacyUnreviewed === true;
+}
+
+export function loadLegacyDocuments(projectRoot) {
+  const listPath = path.join(projectRoot, 'config', 'legacy-docs.json');
+  if (!fs.existsSync(listPath)) {
+    return new Set();
+  }
+  const list = JSON.parse(fs.readFileSync(listPath, 'utf8'));
+  if (list.version !== 1 || !Array.isArray(list.documents)) {
+    throw new Error('config/legacy-docs.json must use version 1 and a documents array.');
+  }
+  return new Set(list.documents);
+}
+
 export function isStrictDocument(document, changedFiles) {
+  if (isLegacyUnreviewed(document)) {
+    return false;
+  }
   return (
     changedFiles.has(document.projectPath) ||
     Boolean(document.data?.customProps?.contentId)

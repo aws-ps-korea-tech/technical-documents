@@ -19,7 +19,7 @@
     },
     "slug": {
       "type": "string",
-      "pattern": "^/[a-z0-9][a-z0-9/-]*$"
+      "description": "New documents use lowercase ASCII, numbers and hyphens. Documents marked legacyUnreviewed keep their published URL, which may contain Korean or other characters."
     },
     "keywords": {
       "type": "array",
@@ -128,6 +128,10 @@
             {"type": "null"},
             {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}
           ]
+        },
+        "legacyUnreviewed": {
+          "type": "boolean",
+          "description": "Marks a document that predates these rules and has not been reviewed. Only files listed in config/legacy-docs.json may set it."
         }
       },
       "additionalProperties": true,
@@ -140,13 +144,44 @@
             "required": ["publicationStatus"]
           },
           "then": {
-            "properties": {
-              "lastReviewed": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}
-            }
+            "anyOf": [
+              {
+                "properties": {
+                  "lastReviewed": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}
+                }
+              },
+              {
+                "required": ["legacyUnreviewed"],
+                "properties": {"legacyUnreviewed": {"const": true}}
+              }
+            ]
           }
         }
       ]
     }
   },
+  "allOf": [
+    {
+      "if": {
+        "required": ["customProps"],
+        "properties": {
+          "customProps": {
+            "required": ["legacyUnreviewed"],
+            "properties": {"legacyUnreviewed": {"const": true}}
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "slug": {"pattern": "^/[\\p{L}\\p{N}][\\p{L}\\p{N}/_.-]*$"}
+        }
+      },
+      "else": {
+        "properties": {
+          "slug": {"pattern": "^/[a-z0-9][a-z0-9/-]*$"}
+        }
+      }
+    }
+  ],
   "additionalProperties": true
 }

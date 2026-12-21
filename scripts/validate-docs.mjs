@@ -9,8 +9,10 @@ import {
   findLine,
   getChangedFiles,
   isExternalTarget,
+  isLegacyUnreviewed,
   isPublished,
   loadBaseline,
+  loadLegacyDocuments,
   loadDocuments,
   parseChangedFrom,
   reportIssues,
@@ -22,6 +24,7 @@ const projectRoot = process.cwd();
 const changedFrom = parseChangedFrom();
 const changedFiles = getChangedFiles(projectRoot, changedFrom);
 const baseline = loadBaseline(projectRoot);
+const legacyDocuments = loadLegacyDocuments(projectRoot);
 const documents = loadDocuments(projectRoot);
 const schema = JSON.parse(
   fs.readFileSync(path.join(projectRoot, 'schemas', 'doc-frontmatter.schema.json'), 'utf8'),
@@ -275,7 +278,7 @@ function validateHeadingIds(document) {
 
 function validateRequiredSections(document) {
   const props = document.data?.customProps ?? {};
-  if (!isPublished(document) || props.contentType !== 'hands-on') {
+  if (!isPublished(document) || props.contentType !== 'hands-on' || isLegacyUnreviewed(document)) {
     return;
   }
   if (!/(?:\{#verification\}|^##\s+(?:결과 확인|Verification)\b)/im.test(document.content)) {
@@ -323,6 +326,14 @@ for (const document of documents) {
   }
 
   const props = document.data?.customProps ?? {};
+  if (isLegacyUnreviewed(document) && !legacyDocuments.has(document.projectPath)) {
+    addDocumentIssue(
+      document,
+      'LEGACY_MARKER_NOT_ALLOWED',
+      'legacyUnreviewed는 config/legacy-docs.json에 있는 기존 문서에만 사용할 수 있습니다. 새 문서는 실제 검토 날짜(lastReviewed)를 기록하세요.',
+      {strict: true},
+    );
+  }
   validateDate(document, props.lastReviewed, 'lastReviewed');
   validateSlug(document);
   validatePublicationStatus(document);

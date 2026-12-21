@@ -7,6 +7,7 @@ import {
   addIssue,
   findLine,
   getChangedFiles,
+  isStrictDocument,
   loadBaseline,
   loadDocuments,
   parseChangedFrom,
@@ -146,7 +147,7 @@ for (const absolutePath of collectTextFiles()) {
   const text = fs.readFileSync(absolutePath, 'utf8');
   const document = documentByPath.get(projectPath);
   const strict = document
-    ? changedFiles.has(projectPath) || Boolean(document.data?.customProps?.contentId)
+    ? isStrictDocument(document, changedFiles)
     : changedFiles.has(projectPath);
 
   for (const pattern of patterns) {
