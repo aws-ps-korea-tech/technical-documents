@@ -73,6 +73,9 @@ export class SiteStack extends Stack {
         viewerProtocolPolicy: cloudfront.ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
         cachePolicy: cloudfront.CachePolicy.CACHING_OPTIMIZED,
         compress: true,
+        // AWS managed policy (HSTS, X-Content-Type-Options, X-Frame-Options, Referrer-Policy,
+        // X-XSS-Protection). It is not a custom policy, so the Free plan limits still hold.
+        responseHeadersPolicy: cloudfront.ResponseHeadersPolicy.SECURITY_HEADERS,
         functionAssociations: [
           { function: this.viewerRequestFunction, eventType: cloudfront.FunctionEventType.VIEWER_REQUEST },
         ],
