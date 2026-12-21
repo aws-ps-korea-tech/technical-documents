@@ -1,5 +1,40 @@
 ---
-title: "Lessons Learned: WARP ExomeGermlineSingleSample → AWS HealthOmics 마이그레이션"
+title: 'Lessons Learned: WARP ExomeGermlineSingleSample → AWS HealthOmics 마이그레이션'
+description: 'Omics on AWS: Lessons Learned: WARP ExomeGermlineSingleSample → AWS HealthOmics 마이그레이션 관련 기술 자료입니다.'
+slug: /omics-on-aws/aws-healthomics/lessons-learned-warp-exomegermlinesinglesample-aws-healthomics
+keywords:
+  - 'Lessons Learned: WARP ExomeGermlineSingleSample → AWS HealthOmics 마이그레이션'
+  - Amazon S3
+  - AWS HealthOmics
+  - AWS IAM
+  - Amazon VPC
+  - AWS CLI
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-aws-healthomics-lessons-learned-warp-exomegermlinesinglesample-aws-healthomics
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS HealthOmics
+    - AWS IAM
+    - Amazon VPC
+    - AWS CLI
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Lessons Learned: WARP ExomeGermlineSingleSample → AWS HealthOmics 마이그레이션

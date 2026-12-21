@@ -1,5 +1,41 @@
 ---
-title: "보안 및 IAM 전략"
+title: 보안 및 IAM 전략
+description: 'Omics on AWS: 보안 및 IAM 전략 관련 기술 자료입니다.'
+slug: /omics-on-aws/hpp-production-workflows/iam
+keywords:
+  - 보안 및 IAM 전략
+  - Amazon S3
+  - AWS HealthOmics
+  - AWS IAM
+  - Amazon VPC
+  - AWS CloudTrail
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-hpp-production-workflows-iam
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS HealthOmics
+    - AWS IAM
+    - Amazon VPC
+    - AWS CloudTrail
+    - AWS Key Management Service
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 보안 및 IAM 전략

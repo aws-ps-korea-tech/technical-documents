@@ -1,5 +1,40 @@
 ---
-title: "AWS 아키텍처 전략"
+title: AWS 아키텍처 전략
+description: 'Omics on AWS: AWS 아키텍처 전략 관련 기술 자료입니다.'
+slug: /omics-on-aws/hpp-production-workflows/aws
+keywords:
+  - AWS 아키텍처 전략
+  - AWS Batch
+  - AWS HealthOmics
+  - Amazon VPC
+  - Amazon CloudWatch
+  - Amazon Elastic File System
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-hpp-production-workflows-aws
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: architecture
+  level: intermediate
+  awsServices:
+    - AWS Batch
+    - AWS HealthOmics
+    - Amazon VPC
+    - Amazon CloudWatch
+    - Amazon Elastic File System
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS 아키텍처 전략

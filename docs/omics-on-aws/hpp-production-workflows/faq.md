@@ -1,5 +1,41 @@
 ---
-title: "FAQ 및 결론"
+title: FAQ 및 결론
+description: 'Omics on AWS: FAQ 및 결론 관련 기술 자료입니다.'
+slug: /omics-on-aws/hpp-production-workflows/faq
+keywords:
+  - FAQ 및 결론
+  - Amazon S3
+  - AWS Batch
+  - AWS HealthOmics
+  - AWS IAM
+  - Amazon VPC
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-hpp-production-workflows-faq
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS Batch
+    - AWS HealthOmics
+    - AWS IAM
+    - Amazon VPC
+    - AWS DataSync
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # FAQ 및 결론

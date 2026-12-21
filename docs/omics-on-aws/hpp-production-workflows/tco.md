@@ -1,5 +1,38 @@
 ---
-title: "리소스 요구사항 및 TCO 분석"
+title: 리소스 요구사항 및 TCO 분석
+description: 'Omics on AWS: 리소스 요구사항 및 TCO 분석 관련 기술 자료입니다.'
+slug: /omics-on-aws/hpp-production-workflows/tco
+keywords:
+  - 리소스 요구사항 및 TCO 분석
+  - Amazon S3
+  - Amazon EC2
+  - AWS Batch
+  - AWS HealthOmics
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-hpp-production-workflows-tco
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS Batch
+    - AWS HealthOmics
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 리소스 요구사항 및 TCO 분석

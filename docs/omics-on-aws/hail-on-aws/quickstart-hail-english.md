@@ -1,5 +1,41 @@
 ---
-title: "Quickstart Hail (English)"
+title: Quickstart Hail (English)
+description: 'Omics on AWS: Quickstart Hail (English) 관련 기술 자료입니다.'
+slug: /omics-on-aws/hail-on-aws/quickstart-hail-english
+keywords:
+  - Quickstart Hail (English)
+  - Amazon S3
+  - Amazon EC2
+  - Amazon SageMaker
+  - Amazon EMR
+  - AWS CloudFormation
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-hail-on-aws-quickstart-hail-english
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - Amazon SageMaker
+    - Amazon EMR
+    - AWS CloudFormation
+    - Amazon VPC
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Quickstart Hail (English)
@@ -51,14 +87,15 @@ sudo dnf install git
 
 # CloudFormation stack preparation
 
-1\. Prepare the AWS credentials and apply them in the terminal.
+1\. Sign in with an AWS CLI profile that uses an IAM role or AWS IAM Identity Center, and select it in the terminal. Do not export long-term access keys.
 
 ```bash
-export AWS_DEFAULT_REGION="{AWS_REGION}"
-export AWS_ACCESS_KEY_ID="{ACCESS_KEY}"
-export AWS_SECRET_ACCESS_KEY="{SECRET_ACCESS_KEY}"
-export AWS_SESSION_TOKEN="{SESSION_TOKEN}"
+aws sso login --profile <AWS_PROFILE>
+export AWS_PROFILE="<AWS_PROFILE>"
+export AWS_DEFAULT_REGION="<AWS_REGION>"
 ```
+
+`<AWS_PROFILE>` is the name of a profile in your AWS CLI configuration. If your organization does not use IAM Identity Center, run `aws configure list-profiles` and select the profile that assumes your IAM role.
 
 2\. Create an S3 bucket in the region where you want to launch this CloudFormation stack.
 

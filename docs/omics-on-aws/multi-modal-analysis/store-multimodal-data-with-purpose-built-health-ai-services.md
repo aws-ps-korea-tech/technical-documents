@@ -1,5 +1,38 @@
 ---
-title: "Store multimodal data with purpose-built Health AI services"
+title: Store multimodal data with purpose-built Health AI services
+description: 'Omics on AWS: Store multimodal data with purpose-built Health AI services 관련 기술 자료입니다.'
+slug: /omics-on-aws/multi-modal-analysis/store-multimodal-data-with-purpose-built-health-ai-services
+keywords:
+  - Store multimodal data with purpose-built Health AI services
+  - AWS HealthOmics
+  - Amazon SageMaker
+  - Amazon Athena
+  - AWS IAM
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-multi-modal-analysis-store-multimodal-data-with-purpose-built-health-ai-services
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - AWS HealthOmics
+    - Amazon SageMaker
+    - Amazon Athena
+    - AWS IAM
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Store multimodal data with purpose-built Health AI services

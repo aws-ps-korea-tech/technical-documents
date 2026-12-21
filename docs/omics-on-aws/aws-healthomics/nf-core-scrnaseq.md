@@ -1,5 +1,36 @@
 ---
-title: "Nf-core 워크플로우 마이그레이션 하기 (scrnaseq)"
+title: Nf-core 워크플로우 마이그레이션 하기 (scrnaseq)
+description: 'Omics on AWS: Nf-core 워크플로우 마이그레이션 하기 (scrnaseq) 관련 기술 자료입니다.'
+slug: /omics-on-aws/aws-healthomics/nf-core-scrnaseq
+keywords:
+  - Nf-core 워크플로우 마이그레이션 하기 (scrnaseq)
+  - Amazon S3
+  - AWS HealthOmics
+  - AWS IAM
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-aws-healthomics-nf-core-scrnaseq
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS HealthOmics
+    - AWS IAM
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Nf-core 워크플로우 마이그레이션 하기 (scrnaseq)

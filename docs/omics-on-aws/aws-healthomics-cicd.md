@@ -1,5 +1,41 @@
 ---
-title: "AWS HealthOmics 워크플로우를 위한 CI/CD 파이프라인 구축하기"
+title: AWS HealthOmics 워크플로우를 위한 CI/CD 파이프라인 구축하기
+description: 'Omics on AWS: AWS HealthOmics 워크플로우를 위한 CI/CD 파이프라인 구축하기 관련 기술 자료입니다.'
+slug: /omics-on-aws/aws-healthomics-cicd
+keywords:
+  - AWS HealthOmics 워크플로우를 위한 CI/CD 파이프라인 구축하기
+  - Amazon S3
+  - Amazon EC2
+  - AWS HealthOmics
+  - AWS Lambda
+  - AWS CloudFormation
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-aws-healthomics-cicd
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS HealthOmics
+    - AWS Lambda
+    - AWS CloudFormation
+    - AWS IAM
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS HealthOmics 워크플로우를 위한 CI/CD 파이프라인 구축하기
