@@ -25,7 +25,7 @@ export const SITE_FUNCTION_NAME = 'aws-ps-tech-docs-viewer-request';
  *
  * Kept within the flat-rate Free plan limits: AWS managed cache policy, no custom
  * response-header policy, no real-time logs, WAF web ACL (required by the plan) with
- * 2 managed rules (Free allows 5), CloudFront Functions for edge logic.
+ * 2 managed rules and 1 rate-limit rule (Free allows 5), CloudFront Functions for edge logic.
  */
 export class SiteStack extends Stack {
   readonly bucket: s3.Bucket;
@@ -60,6 +60,7 @@ export class SiteStack extends Stack {
       rules: [
         managedRule('AWSManagedRulesAmazonIpReputationList', 0),
         managedRule('AWSManagedRulesCommonRuleSet', 1),
+        rateLimitRule('RateLimitPerIp', 2),
       ],
     });
 
@@ -118,6 +119,22 @@ function managedRule(name: string, priority: number): wafv2.CfnWebACL.RuleProper
     priority,
     overrideAction: { none: {} },
     statement: { managedRuleGroupStatement: { vendorName: 'AWS', name } },
+    visibilityConfig: { cloudWatchMetricsEnabled: true, metricName: name, sampledRequestsEnabled: true },
+  };
+}
+
+/**
+ * Blocks one IP address that sends more than `limit` requests in 5 minutes. A docs page
+ * pulls about 40 files, so the limit leaves room for a classroom behind one NAT address.
+ * shortcut: one fixed limit for every path, lower it or scope it down if abuse shows up in
+ * the WAF metrics.
+ */
+function rateLimitRule(name: string, priority: number, limit = 10000): wafv2.CfnWebACL.RuleProperty {
+  return {
+    name,
+    priority,
+    action: { block: {} },
+    statement: { rateBasedStatement: { limit, aggregateKeyType: 'IP', evaluationWindowSec: 300 } },
     visibilityConfig: { cloudWatchMetricsEnabled: true, metricName: name, sampledRequestsEnabled: true },
   };
 }
