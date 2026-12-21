@@ -61,8 +61,14 @@ function buildTable(redirectsText) {
     if (table[book][sub] !== undefined) continue; // trailing-slash duplicate
     count++;
     // "page/<slug>" -> "/<book>/<slug>/" is the common case; store 1 to save bytes.
+    // 2 -> "/<book>/"; a string without a leading "/" is relative to "/<book>/".
     const short = sub.startsWith('page/') && target === `/${book}/${encodePath(sub.slice(5))}/`;
-    table[book][sub] = short ? 1 : raw;
+    const home = `/${book}/`;
+    let value = raw;
+    if (short) value = 1;
+    else if (raw === home) value = 2;
+    else if (raw.startsWith(home)) value = raw.slice(home.length);
+    table[book][sub] = value;
   }
   return { table, direct, count };
 }
@@ -81,7 +87,7 @@ if(x)return{statusCode:301,statusDescription:'Moved Permanently',headers:{locati
 if(u==='/books'||u.indexOf('/books/')===0){
 var r=u.replace(/\\/+$/,'').slice(7).split('/'),b=R[r[0]];
 if(b){var s=r.slice(1).join('/'),d=b[s];
-if(d===1)d='/'+r[0]+'/'+r[2]+'/';else if(d)d=encodeURI(d);
+if(d===1)d='/'+r[0]+'/'+r[2]+'/';else if(d===2)d='/'+r[0]+'/';else if(d){if(d[0]!=='/')d='/'+r[0]+'/'+d;d=encodeURI(d);}
 if(d)return{statusCode:301,statusDescription:'Moved Permanently',headers:{location:{value:d},'cache-control':{value:'max-age=86400'}}};}
 }
 if(u.endsWith('/'))q.uri=u+'index.html';
