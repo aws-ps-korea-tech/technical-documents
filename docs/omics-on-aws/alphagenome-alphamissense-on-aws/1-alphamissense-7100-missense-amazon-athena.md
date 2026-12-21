@@ -1,5 +1,33 @@
 ---
+draft: true
 title: "1편 · AlphaMissense 7,100만 missense 변이 점수표를 Amazon Athena로 조회하기: 서버 없는 변이 주석 데이터 레이크"
+description: "AlphaMissense 점수표를 Amazon Athena로 조회하는 시리즈 1편 초안"
+slug: /omics-on-aws/alphagenome-alphamissense-on-aws/1-alphamissense-7100-missense-amazon-athena
+keywords:
+  - AlphaMissense
+  - Amazon Athena
+tags:
+  - alphamissense
+  - amazon-athena
+customProps:
+  contentId: alphamissense-athena-series-1
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: draft
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - researcher
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon Athena
+    - Amazon S3
+  maintainers:
+    - froguin
+  lastReviewed: null
 ---
 
 # 1편 · AlphaMissense 7,100만 missense 변이 점수표를 Amazon Athena로 조회하기: 서버 없는 변이 주석 데이터 레이크
@@ -7,7 +35,7 @@ title: "1편 · AlphaMissense 7,100만 missense 변이 점수표를 Amazon Athen
 
 > **⚠️ 주의**
 >
-> 비공개 초안 v0.1 (2026-09-22) — AWS 공식 블로그 게재용 시리즈 1편(AlphaMissense). 원본: test-alphagenome/docs/blog_series_01_alphamissense_athena_ko.md (git 2353cd7). 본문에 [TODO] 14개가 남아 있습니다. 검토 후 게재 절차(Public Model·데이터셋 승인, BLL Media Review, Open Source 리뷰, PCSR)를 거쳐 게재하며, 이 페이지는 게재 전까지 비공개입니다.
+> 작성 중 초안 v0.1 (2026-09-22) — 시리즈 1편(AlphaMissense) 초안입니다. 본문에 [TODO] 14개가 남아 있어 검토를 마칠 때까지 사이트에서 제외합니다.
 
 
 

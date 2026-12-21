@@ -1,5 +1,33 @@
 ---
+draft: true
 title: "2편 · AlphaGenome을 내 AWS 계정의 GPU에서 직접 돌리기 — 그리고 SageMaker로 API까지"
+description: "AlphaGenome을 GPU 인스턴스에서 실행하고 SageMaker API로 제공하는 시리즈 2편 초안"
+slug: /omics-on-aws/alphagenome-alphamissense-on-aws/2-alphagenome-aws-gpu-sagemaker-api
+keywords:
+  - AlphaGenome
+  - Amazon SageMaker
+tags:
+  - alphagenome
+  - amazon-sagemaker
+customProps:
+  contentId: alphagenome-sagemaker-series-2
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: draft
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - researcher
+  contentType: hands-on
+  level: advanced
+  awsServices:
+    - Amazon EC2
+    - Amazon SageMaker
+  maintainers:
+    - froguin
+  lastReviewed: null
 ---
 
 # 2편 · AlphaGenome을 내 AWS 계정의 GPU에서 직접 돌리기 — 그리고 SageMaker로 API까지
@@ -7,7 +35,7 @@ title: "2편 · AlphaGenome을 내 AWS 계정의 GPU에서 직접 돌리기 — 
 
 > **⚠️ 주의**
 >
-> 비공개 초안 (2026-09-22) — 시리즈 2편(AlphaGenome) 자리입니다. 시리즈 형식 초고를 쓰기 전 단계라 PoC 매뉴얼판 test-alphagenome/docs/blog_alphagenome_on_aws.md (git e9f4d36)을 그대로 올렸습니다. 게재용으로는 개요(docs/blog_series_outline.md §2)에 따라 재작성이 필요합니다: 절차형 구조, TAL1 인핸서 indel 예시, AlphaGenome Atlas 대비 셀프호스팅 근거, 표현 규칙(§6: GPU 제품명·타사 클라우드 언급·'오픈소스/무료' 표현·개인 낭비 내역 제거), Public Model 법무 티켓 결과 반영.
+> 작성 중 초안 (2026-09-22) — 시리즈 2편(AlphaGenome) 초안입니다. 게재용 구성으로 다시 쓰기 전까지 사이트에서 제외합니다.
 
 
 **공개 가중치를 EC2의 L40S 한 장에 올려 유전자 변이 효과를 예측하고, 같은 모델을 실시간 엔드포인트로 서빙하기까지, 처음부터 끝까지 따라하기**
@@ -169,7 +197,7 @@ GPU 인스턴스는 두 가지 이유로 안 뜹니다. 계정의 **쿼터**(GPU
 
 읽기 전용입니다. 리소스를 만들지 않고 `docs/preflight.md`에 다음을 적어 줍니다.
 
-- 지금 자격 증명의 계정 ID (`--expected-account 123456789012`를 주면 다른 계정이면 멈춥니다)
+- 지금 자격 증명의 계정 ID (`--expected-account <ACCOUNT_ID>`를 주면 다른 계정이면 멈춥니다)
 - EC2 G/VT 계열 vCPU 쿼터(`g6e.2xlarge`는 8 필요)와 P 계열(`p5.4xlarge`는 16 필요) → 각각 `GO` 여부
 - SageMaker `ml.g6e.4xlarge` 엔드포인트 쿼터(1 필요)
 - 각 리전에서 `g6e.2xlarge`·`p5.4xlarge`를 제공하는 AZ 목록
@@ -185,8 +213,8 @@ GPU 인스턴스는 두 가지 이유로 안 뜹니다. 계정의 **쿼터**(GPU
 
 ```bash
 ./scripts/launch_ec2.sh --region us-east-1 --instance-type g6e.2xlarge
-# ... 출력 마지막 줄:  INSTANCE_ID=i-0123456789abcdef0
-IID=i-0123456789abcdef0
+# ... 출력 마지막 줄:  INSTANCE_ID=<INSTANCE_ID>
+IID=<INSTANCE_ID>
 ```
 
 스크립트가 하는 일을 순서대로 적으면:
@@ -223,7 +251,7 @@ IID=i-0123456789abcdef0
 ./scripts/create_idle_alarms.sh --region us-east-1 --instance-id $IID
 ```
 
-CloudWatch 알람 두 개가 생깁니다. 둘 다 액션은 `arn:aws:automate:us-east-1:ec2:terminate`, 즉 EC2가 스스로 종료합니다.
+CloudWatch 알람 두 개가 생깁니다. 둘 다 액션은 `arn:aws:automate:<AWS_REGION>:ec2:terminate`, 즉 EC2가 스스로 종료합니다.
 
 - `alphagenome-poc-idle-cpu`: 1시간 평균 CPU &lt; 2%가 **12회 연속** (단순 미사용)
 - `alphagenome-poc-unresponsive`: 상태 확인 실패가 **12회 연속** (멈춤·무응답)
@@ -286,7 +314,7 @@ HF_TOKEN loaded from Secrets Manager alphagenome/hf_token (us-east-1)
 JAX 0.10.2 devices: [CudaDevice(id=0)]
 weights loaded from huggingface:google/alphagenome-all-folds in 20.4s
 predict_variant: first (incl. JIT) 57.6s, second 1.65s
-wrote /home/ubuntu/outputs/chr22_36201698_A_C_rna_seq.png
+wrote outputs/chr22_36201698_A_C_rna_seq.png
 RUN_EXIT=0
 ```
 
