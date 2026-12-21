@@ -1,5 +1,41 @@
 ---
-title: "Amazon Genomics CLI - 핸즈온 가이드"
+title: Amazon Genomics CLI - 핸즈온 가이드
+description: 'Omics on AWS: Amazon Genomics CLI - 핸즈온 가이드 관련 기술 자료입니다.'
+slug: /omics-on-aws/amazon-genomics-cli-vDj
+keywords:
+  - Amazon Genomics CLI - 핸즈온 가이드
+  - Amazon S3
+  - AWS Batch
+  - AWS CloudFormation
+  - Amazon VPC
+  - Amazon CloudWatch
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-amazon-genomics-cli-vdj
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS Batch
+    - AWS CloudFormation
+    - Amazon VPC
+    - Amazon CloudWatch
+    - Amazon DynamoDB
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Amazon Genomics CLI - 핸즈온 가이드

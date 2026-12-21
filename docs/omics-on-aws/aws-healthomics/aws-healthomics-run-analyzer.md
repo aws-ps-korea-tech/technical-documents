@@ -1,5 +1,32 @@
 ---
-title: "AWS HealthOmics Run Analyzer 분석 리포트"
+title: AWS HealthOmics Run Analyzer 분석 리포트
+description: 'Omics on AWS: AWS HealthOmics Run Analyzer 분석 리포트 관련 기술 자료입니다.'
+slug: /omics-on-aws/aws-healthomics/aws-healthomics-run-analyzer
+keywords:
+  - AWS HealthOmics Run Analyzer 분석 리포트
+  - AWS HealthOmics
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-aws-healthomics-aws-healthomics-run-analyzer
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - AWS HealthOmics
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS HealthOmics Run Analyzer 분석 리포트

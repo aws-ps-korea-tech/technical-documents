@@ -1,5 +1,41 @@
 ---
-title: "AWS HealthOmics 소개 및 주요 링크"
+title: AWS HealthOmics 소개 및 주요 링크
+description: 'Omics on AWS: AWS HealthOmics 소개 및 주요 링크 관련 기술 자료입니다.'
+slug: /omics-on-aws/aws-healthomics
+keywords:
+  - AWS HealthOmics 소개 및 주요 링크
+  - Amazon S3
+  - AWS HealthOmics
+  - Amazon Athena
+  - AWS IAM
+  - Amazon CloudWatch
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-aws-healthomics-aws-healthomics
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: overview
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS HealthOmics
+    - Amazon Athena
+    - AWS IAM
+    - Amazon CloudWatch
+    - AWS CLI
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS HealthOmics 소개 및 주요 링크

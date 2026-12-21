@@ -1,5 +1,41 @@
 ---
-title: "AWS HealthOmics로 유전체 분석 (Fastq to VCF, Annotation) 자동화하기"
+title: AWS HealthOmics로 유전체 분석 (Fastq to VCF, Annotation) 자동화하기
+description: 'Omics on AWS: AWS HealthOmics로 유전체 분석 (Fastq to VCF, Annotation) 자동화하기 관련 기술 자료입니다.'
+slug: /omics-on-aws/aws-healthomics/aws-healthomics-fastq-to-vcf-annotation
+keywords:
+  - AWS HealthOmics로 유전체 분석 (Fastq to VCF, Annotation) 자동화하기
+  - Amazon S3
+  - AWS HealthOmics
+  - AWS Lambda
+  - AWS CloudFormation
+  - AWS IAM
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-aws-healthomics-aws-healthomics-fastq-to-vcf-annotation
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS HealthOmics
+    - AWS Lambda
+    - AWS CloudFormation
+    - AWS IAM
+    - Amazon CloudWatch
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS HealthOmics로 유전체 분석 (Fastq to VCF, Annotation) 자동화하기

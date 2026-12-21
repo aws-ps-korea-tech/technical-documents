@@ -1,5 +1,38 @@
 ---
-title: "Hail with Amazon EMR notebook"
+title: Hail with Amazon EMR notebook
+description: 'Omics on AWS: Hail with Amazon EMR notebook 관련 기술 자료입니다.'
+slug: /omics-on-aws/hail-on-aws/hail-with-amazon-emr-notebook
+keywords:
+  - Hail with Amazon EMR notebook
+  - Amazon S3
+  - Amazon EC2
+  - Amazon EMR
+  - Amazon VPC
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-hail-on-aws-hail-with-amazon-emr-notebook
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - Amazon EMR
+    - Amazon VPC
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Hail with Amazon EMR notebook

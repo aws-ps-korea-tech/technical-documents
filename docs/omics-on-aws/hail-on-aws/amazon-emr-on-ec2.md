@@ -1,5 +1,41 @@
 ---
-title: "Amazon EMR on EC2"
+title: Amazon EMR on EC2
+description: 'Omics on AWS: Amazon EMR on EC2 관련 기술 자료입니다.'
+slug: /omics-on-aws/hail-on-aws/amazon-emr-on-ec2
+keywords:
+  - Amazon EMR on EC2
+  - Amazon S3
+  - Amazon EC2
+  - Amazon EMR
+  - AWS Glue
+  - AWS CloudFormation
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-hail-on-aws-amazon-emr-on-ec2
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - Amazon EMR
+    - AWS Glue
+    - AWS CloudFormation
+    - AWS IAM
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Amazon EMR on EC2

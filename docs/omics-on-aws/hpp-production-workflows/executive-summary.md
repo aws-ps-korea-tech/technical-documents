@@ -1,5 +1,38 @@
 ---
-title: "개요 및 Executive Summary"
+title: 개요 및 Executive Summary
+description: 'Omics on AWS: 개요 및 Executive Summary 관련 기술 자료입니다.'
+slug: /omics-on-aws/hpp-production-workflows/executive-summary
+keywords:
+  - 개요 및 Executive Summary
+  - Amazon S3
+  - AWS HealthOmics
+  - AWS IAM
+  - Amazon CloudWatch
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-hpp-production-workflows-executive-summary
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: overview
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS HealthOmics
+    - AWS IAM
+    - Amazon CloudWatch
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 개요 및 Executive Summary

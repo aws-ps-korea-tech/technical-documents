@@ -1,5 +1,34 @@
 ---
-title: "AWS HealthOmics - Storage"
+title: AWS HealthOmics - Storage
+description: 'Omics on AWS: AWS HealthOmics - Storage 관련 기술 자료입니다.'
+slug: /omics-on-aws/aws-healthomics/aws-healthomics-storage
+keywords:
+  - AWS HealthOmics - Storage
+  - Amazon S3
+  - AWS HealthOmics
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-aws-healthomics-aws-healthomics-storage
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS HealthOmics
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS HealthOmics - Storage

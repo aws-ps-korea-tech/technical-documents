@@ -1,5 +1,34 @@
 ---
-title: "WDL 워크플로우 마이그레이션 하기 (HiFi-human-WGS-WDL)"
+title: WDL 워크플로우 마이그레이션 하기 (HiFi-human-WGS-WDL)
+description: 'Omics on AWS: WDL 워크플로우 마이그레이션 하기 (HiFi-human-WGS-WDL) 관련 기술 자료입니다.'
+slug: /omics-on-aws/aws-healthomics/wdl-hifi-human-wgs-wdl
+keywords:
+  - WDL 워크플로우 마이그레이션 하기 (HiFi-human-WGS-WDL)
+  - Amazon EC2
+  - AWS HealthOmics
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-aws-healthomics-wdl-hifi-human-wgs-wdl
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+    - AWS HealthOmics
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # WDL 워크플로우 마이그레이션 하기 (HiFi-human-WGS-WDL)

@@ -1,5 +1,41 @@
 ---
-title: "Quickstart Hail (Korean)"
+title: Quickstart Hail (Korean)
+description: 'Omics on AWS: Quickstart Hail (Korean) 관련 기술 자료입니다.'
+slug: /omics-on-aws/hail-on-aws/quickstart-hail-korean
+keywords:
+  - Quickstart Hail (Korean)
+  - Amazon S3
+  - Amazon EC2
+  - Amazon SageMaker
+  - Amazon EMR
+  - AWS CloudFormation
+tags:
+  - omics-on-aws
+customProps:
+  contentId: legacy-docs-omics-on-aws-hail-on-aws-quickstart-hail-korean
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - Amazon SageMaker
+    - Amazon EMR
+    - AWS CloudFormation
+    - Amazon VPC
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Quickstart Hail (Korean)
