@@ -1,5 +1,31 @@
 ---
-title: "Cloud9"
+title: Cloud9
+description: '대학 고객을 위한 AWS 길라잡이: Cloud9 관련 기술 자료입니다.'
+slug: /aws/aws-2/cloud9
+keywords:
+  - Cloud9
+  - Amazon EC2
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-2-cloud9
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Cloud9

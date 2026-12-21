@@ -1,5 +1,33 @@
 ---
-title: "공유 AMI로부터 가상 머신 시작하기"
+title: 공유 AMI로부터 가상 머신 시작하기
+description: '대학 고객을 위한 AWS 길라잡이: 공유 AMI로부터 가상 머신 시작하기 관련 기술 자료입니다.'
+slug: /aws/aws-2/ami
+keywords:
+  - 공유 AMI로부터 가상 머신 시작하기
+  - Amazon EC2
+  - Amazon VPC
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-2-ami
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+    - Amazon VPC
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 공유 AMI로부터 가상 머신 시작하기

@@ -1,5 +1,30 @@
 ---
-title: "루트 계정 보호하기 - OTP 설정 (필수 영상)"
+title: 루트 계정 보호하기 - OTP 설정 (필수 영상)
+description: '대학 고객을 위한 AWS 길라잡이: 루트 계정 보호하기 - OTP 설정 (필수 영상) 관련 기술 자료입니다.'
+slug: /aws/otp
+keywords:
+  - 루트 계정 보호하기 - OTP 설정 (필수 영상)
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-otp
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - AWS
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 루트 계정 보호하기 - OTP 설정 (필수 영상)

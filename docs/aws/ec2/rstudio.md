@@ -1,5 +1,31 @@
 ---
-title: "Rstudio 실습환경 자동화 구성"
+title: Rstudio 실습환경 자동화 구성
+description: '대학 고객을 위한 AWS 길라잡이: Rstudio 실습환경 자동화 구성 관련 기술 자료입니다.'
+slug: /aws/ec2/rstudio
+keywords:
+  - Rstudio 실습환경 자동화 구성
+  - Amazon EC2
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-ec2-rstudio
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Rstudio 실습환경 자동화 구성

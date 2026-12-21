@@ -1,5 +1,36 @@
 ---
-title: "AWS CLI"
+title: AWS CLI
+description: '대학 고객을 위한 AWS 길라잡이: AWS CLI 관련 기술 자료입니다.'
+slug: /aws/aws-2/aws-cli
+keywords:
+  - AWS CLI
+  - Amazon S3
+  - Amazon EC2
+  - AWS IAM
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-2-aws-cli
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS IAM
+    - AWS CLI
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS CLI
