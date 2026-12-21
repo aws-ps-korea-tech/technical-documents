@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: 연구자를 위한 AWS 학습 기초
 description: '대학 고객을 위한 AWS 길라잡이: 연구자를 위한 AWS 학습 기초 관련 기술 자료입니다.'
 slug: /aws/aws-2

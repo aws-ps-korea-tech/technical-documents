@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: Multi-modal analysis
 description: 'Omics on AWS: Multi-modal analysis 관련 기술 자료입니다.'
 slug: /omics-on-aws/multi-modal-analysis

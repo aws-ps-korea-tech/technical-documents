@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: Genome Data Delivery Portal on AWS
 description: 'Genome Data Delivery Portal: Genome Data Delivery Portal on AWS 관련 기술 자료입니다.'
 slug: /genome-data-delivery-portal-on-aws

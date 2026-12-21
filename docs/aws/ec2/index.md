@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: EC2 따라잡기
 description: '대학 고객을 위한 AWS 길라잡이: EC2 따라잡기 관련 기술 자료입니다.'
 slug: /aws/ec2

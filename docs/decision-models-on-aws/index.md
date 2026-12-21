@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: Decision Models on AWS
 description: 'Decision Models on AWS: Decision Models on AWS 관련 기술 자료입니다.'
 slug: /decision-models-on-aws

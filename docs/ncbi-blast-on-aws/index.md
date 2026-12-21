@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: NCBI BLAST on AWS
 description: 'NCBI BLAST on AWS: NCBI BLAST on AWS 관련 기술 자료입니다.'
 slug: /ncbi-blast-on-aws

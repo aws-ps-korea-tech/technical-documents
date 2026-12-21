@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: eGovFramework on AWS
 description: 'eGovFramework on AWS: eGovFramework on AWS 관련 기술 자료입니다.'
 slug: /egovframework-on-aws

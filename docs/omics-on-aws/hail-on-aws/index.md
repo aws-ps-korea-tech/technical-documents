@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: Hail on AWS
 description: 'Omics on AWS: Hail on AWS 관련 기술 자료입니다.'
 slug: /omics-on-aws/hail-on-aws

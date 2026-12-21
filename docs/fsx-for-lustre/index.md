@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: FSx for Lustre
 description: 'FSx for Lustre: FSx for Lustre 관련 기술 자료입니다.'
 slug: /fsx-for-lustre
