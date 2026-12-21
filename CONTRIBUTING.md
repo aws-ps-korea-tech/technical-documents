@@ -118,6 +118,11 @@ customProps:
 - `lastReviewed`에는 실제 기술 검토를 마친 날짜를 `YYYY-MM-DD`로 기록합니다.
 - 작성 중에는 `draft: true`와 `publicationStatus: draft`를 함께 둡니다.
 - 발행할 때 `draft: true`를 제거하고 `publicationStatus: published`로 변경합니다.
+- `slug`에는 한글을 쓸 수 있습니다. 이미 공개된 주소를 유지하기 위한 것이므로 새 문서는 영문 소문자 slug를 권장합니다.
+
+### 검토 전 기존 문서
+
+새 규칙 이전에 게시된 문서는 `config/legacy-docs.json`에 경로가 있고, 메타데이터에 `legacyUnreviewed: true`와 `lastReviewed: null`을 둡니다. 이 표시가 있는 문서는 실제 검토 날짜 없이 `published`일 수 있고, 본문 규칙 위반(코드 블록 언어, 자리표시자 등)은 경고로만 나옵니다. 기술 검토를 마치면 `legacyUnreviewed`를 지우고 `lastReviewed`에 실제 검토 날짜를 적은 뒤 목록에서 경로를 뺍니다. 새 문서에는 이 표시를 쓸 수 없습니다(검증기가 막습니다).
 
 허용되는 메타데이터 값은 [프런트 매터 스키마](schemas/doc-frontmatter.schema.json)에서 확인할 수 있습니다.
 
