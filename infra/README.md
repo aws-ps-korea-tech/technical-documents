@@ -48,7 +48,7 @@ access to this repository; otherwise the pipeline runs only when started manuall
 
 ## Commands
 
-Requires Node 22 and credentials for the target account (for example an SSO profile).
+Requires Node 24 and credentials for the target account (for example an SSO profile).
 
 ```bash
 cd infra
