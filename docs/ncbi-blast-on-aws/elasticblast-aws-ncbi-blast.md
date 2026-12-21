@@ -1,5 +1,41 @@
 ---
-title: "ElasticBLAST로 AWS에서 대규모 NCBI BLAST 검색 실행하기: 동작 원리, 비용, 알아야 할 제약"
+title: 'ElasticBLAST로 AWS에서 대규모 NCBI BLAST 검색 실행하기: 동작 원리, 비용, 알아야 할 제약'
+description: 'NCBI BLAST on AWS: ElasticBLAST로 AWS에서 대규모 NCBI BLAST 검색 실행하기: 동작 원리, 비용, 알아야 할 제약 관련 기술 자료입니다.'
+slug: /ncbi-blast-on-aws/elasticblast-aws-ncbi-blast
+keywords:
+  - 'ElasticBLAST로 AWS에서 대규모 NCBI BLAST 검색 실행하기: 동작 원리, 비용, 알아야 할 제약'
+  - Amazon S3
+  - Amazon EC2
+  - AWS Batch
+  - AWS Lambda
+  - AWS CloudFormation
+tags:
+  - ncbi-blast-on-aws
+customProps:
+  contentId: legacy-docs-ncbi-blast-on-aws-elasticblast-aws-ncbi-blast
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: performance-cost
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS Batch
+    - AWS Lambda
+    - AWS CloudFormation
+    - AWS IAM
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # ElasticBLAST로 AWS에서 대규모 NCBI BLAST 검색 실행하기: 동작 원리, 비용, 알아야 할 제약

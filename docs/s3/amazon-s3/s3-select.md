@@ -1,5 +1,32 @@
 ---
-title: "S3 Select 기능 소개"
+title: S3 Select 기능 소개
+description: 'Amazon S3: S3 Select 기능 소개 관련 기술 자료입니다.'
+slug: /s3/amazon-s3/s3-select
+keywords:
+  - S3 Select 기능 소개
+  - Amazon S3
+tags:
+  - s3
+customProps:
+  contentId: legacy-docs-s3-amazon-s3-s3-select
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: overview
+  level: intermediate
+  awsServices:
+    - Amazon S3
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # S3 Select 기능 소개

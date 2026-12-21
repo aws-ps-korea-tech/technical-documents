@@ -1,5 +1,38 @@
 ---
-title: "EBS Snapshot 프로비저닝 성능 분석"
+title: EBS Snapshot 프로비저닝 성능 분석
+description: 'AWS BLAST Performance Testing: EBS Snapshot 프로비저닝 성능 분석 관련 기술 자료입니다.'
+slug: /aws-blast-performance-testing/ebs-snapshot
+keywords:
+  - EBS Snapshot 프로비저닝 성능 분석
+  - Amazon S3
+  - Amazon EC2
+  - AWS Batch
+  - Amazon ECS
+tags:
+  - aws-blast-performance-testing
+customProps:
+  contentId: legacy-docs-aws-blast-performance-testing-ebs-snapshot
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: performance-cost
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS Batch
+    - Amazon ECS
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # EBS Snapshot 프로비저닝 성능 분석

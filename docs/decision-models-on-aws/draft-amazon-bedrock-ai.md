@@ -1,5 +1,40 @@
 ---
-title: "[DRAFT] 병원편 — 결정은 서울 안에서, 생성은 비개인 데이터만 밖으로: 결정 모델과 Amazon Bedrock으로 국내 처리 요건을 지키는 병원 AI 설계"
+title: '[DRAFT] 병원편 — 결정은 서울 안에서, 생성은 비개인 데이터만 밖으로: 결정 모델과 Amazon Bedrock으로 국내 처리 요건을 지키는 병원 AI 설계'
+description: 'Decision Models on AWS: [DRAFT] 병원편 — 결정은 서울 안에서, 생성은 비개인 데이터만 밖으로: 결정 모델과 Amazon Bedrock으로 국내 처리 요건을 지키는 병원 AI 설계 관련 기술 자료입니다.'
+slug: /decision-models-on-aws/draft-amazon-bedrock-ai
+keywords:
+  - '[DRAFT] 병원편 — 결정은 서울 안에서, 생성은 비개인 데이터만 밖으로: 결정 모델과 Amazon Bedrock으로 국내 처리 요건을 지키는 병원 AI 설계'
+  - Amazon S3
+  - Amazon EC2
+  - Amazon Bedrock
+  - Amazon Athena
+  - Amazon EMR
+tags:
+  - decision-models-on-aws
+customProps:
+  contentId: legacy-docs-decision-models-on-aws-draft-amazon-bedrock-ai
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - Amazon Bedrock
+    - Amazon Athena
+    - Amazon EMR
+    - AWS CloudFormation
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # [DRAFT] 병원편 — 결정은 서울 안에서, 생성은 비개인 데이터만 밖으로: 결정 모델과 Amazon Bedrock으로 국내 처리 요건을 지키는 병원 AI 설계

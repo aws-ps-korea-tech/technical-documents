@@ -1,5 +1,40 @@
 ---
-title: "AWS에서 처음 준비하는 ISMS-P: 5단계 로드맵"
+title: 'AWS에서 처음 준비하는 ISMS-P: 5단계 로드맵'
+description: 'ISMS-P on AWS: AWS에서 처음 준비하는 ISMS-P: 5단계 로드맵 관련 기술 자료입니다.'
+slug: /draft-isms-p-on-aws/aws-isms-p-5
+keywords:
+  - 'AWS에서 처음 준비하는 ISMS-P: 5단계 로드맵'
+  - Amazon S3
+  - AWS IAM
+  - Amazon VPC
+  - Amazon CloudWatch
+  - AWS CloudTrail
+tags:
+  - draft-isms-p-on-aws
+customProps:
+  contentId: legacy-docs-draft-isms-p-on-aws-aws-isms-p-5
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS IAM
+    - Amazon VPC
+    - Amazon CloudWatch
+    - AWS CloudTrail
+    - AWS Config
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS에서 처음 준비하는 ISMS-P: 5단계 로드맵

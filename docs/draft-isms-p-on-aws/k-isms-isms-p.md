@@ -1,5 +1,37 @@
 ---
-title: "K-ISMS와 ISMS-P, 무엇을 준비해야 할까"
+title: K-ISMS와 ISMS-P, 무엇을 준비해야 할까
+description: 'ISMS-P on AWS: K-ISMS와 ISMS-P, 무엇을 준비해야 할까 관련 기술 자료입니다.'
+slug: /draft-isms-p-on-aws/k-isms-isms-p
+keywords:
+  - K-ISMS와 ISMS-P, 무엇을 준비해야 할까
+  - Amazon S3
+  - AWS Config
+  - AWS Organizations
+  - Amazon GuardDuty
+tags:
+  - draft-isms-p-on-aws
+customProps:
+  contentId: legacy-docs-draft-isms-p-on-aws-k-isms-isms-p
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS Config
+    - AWS Organizations
+    - Amazon GuardDuty
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # K-ISMS와 ISMS-P, 무엇을 준비해야 할까

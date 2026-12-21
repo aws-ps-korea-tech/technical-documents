@@ -1,5 +1,32 @@
 ---
-title: "Troubleshooting for AWS Batch & Nextflow"
+title: Troubleshooting for AWS Batch & Nextflow
+description: 'AWS Batch: Troubleshooting for AWS Batch & Nextflow 관련 기술 자료입니다.'
+slug: /aws-batch/troubleshooting-for-aws-batch-nextflow
+keywords:
+  - Troubleshooting for AWS Batch & Nextflow
+  - AWS Batch
+tags:
+  - aws-batch
+customProps:
+  contentId: legacy-docs-aws-batch-troubleshooting-for-aws-batch-nextflow
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: troubleshooting
+  level: intermediate
+  awsServices:
+    - AWS Batch
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Troubleshooting for AWS Batch & Nextflow

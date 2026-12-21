@@ -1,5 +1,33 @@
 ---
-title: "AWS Config K-ISMS 적합성 팩으로 기술 통제 점검하기"
+title: AWS Config K-ISMS 적합성 팩으로 기술 통제 점검하기
+description: 'ISMS-P on AWS: AWS Config K-ISMS 적합성 팩으로 기술 통제 점검하기 관련 기술 자료입니다.'
+slug: /draft-isms-p-on-aws/aws-config-k-isms
+keywords:
+  - AWS Config K-ISMS 적합성 팩으로 기술 통제 점검하기
+  - AWS Config
+  - AWS Organizations
+tags:
+  - draft-isms-p-on-aws
+customProps:
+  contentId: legacy-docs-draft-isms-p-on-aws-aws-config-k-isms
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - AWS Config
+    - AWS Organizations
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS Config K-ISMS 적합성 팩으로 기술 통제 점검하기

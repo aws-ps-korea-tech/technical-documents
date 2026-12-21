@@ -1,6 +1,41 @@
 ---
-title: "교육·연구"
-description: "대학과 연구기관을 위한 AWS 기초, 연구 환경, 데이터 및 대규모 분석 가이드"
+title: 교육·연구
+description: 대학과 연구기관을 위한 AWS 기초, 연구 환경, 데이터 및 대규모 분석 가이드
+slug: /sectors/education-research
+keywords:
+  - 교육·연구
+  - Amazon S3
+  - Amazon EC2
+  - AWS Batch
+  - Amazon FSx for Lustre
+  - AWS CLI
+tags:
+  - sectors
+customProps:
+  contentId: legacy-docs-sectors-education-research
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS Batch
+    - Amazon FSx for Lustre
+    - AWS CLI
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 교육·연구

@@ -1,6 +1,37 @@
 ---
-title: "컴퓨팅·고성능 컴퓨팅"
-description: "가상 머신, 배치 작업과 연구용 고성능 컴퓨팅을 위한 AWS 가이드"
+title: 컴퓨팅·고성능 컴퓨팅
+description: 가상 머신, 배치 작업과 연구용 고성능 컴퓨팅을 위한 AWS 가이드
+slug: /topics/compute-hpc
+keywords:
+  - 컴퓨팅·고성능 컴퓨팅
+  - Amazon EC2
+  - AWS Batch
+  - AWS HealthOmics
+tags:
+  - topics
+customProps:
+  contentId: legacy-docs-topics-compute-hpc
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: performance-cost
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+    - AWS Batch
+    - AWS HealthOmics
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 컴퓨팅·고성능 컴퓨팅

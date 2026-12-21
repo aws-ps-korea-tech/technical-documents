@@ -1,5 +1,40 @@
 ---
-title: "문서 중심 검증에서 지속적 보증으로: 한국 제약·바이오를 위한 GxP on AWS"
+title: '문서 중심 검증에서 지속적 보증으로: 한국 제약·바이오를 위한 GxP on AWS'
+description: 'GxP on AWS: 문서 중심 검증에서 지속적 보증으로: 한국 제약·바이오를 위한 GxP on AWS 관련 기술 자료입니다.'
+slug: /gxp-on-aws
+keywords:
+  - '문서 중심 검증에서 지속적 보증으로: 한국 제약·바이오를 위한 GxP on AWS'
+  - Amazon S3
+  - AWS CloudFormation
+  - AWS IAM
+  - Amazon CloudWatch
+  - AWS CloudTrail
+tags:
+  - gxp-on-aws
+customProps:
+  contentId: legacy-docs-gxp-on-aws-gxp-on-aws
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS CloudFormation
+    - AWS IAM
+    - Amazon CloudWatch
+    - AWS CloudTrail
+    - AWS Config
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 문서 중심 검증에서 지속적 보증으로: 한국 제약·바이오를 위한 GxP on AWS

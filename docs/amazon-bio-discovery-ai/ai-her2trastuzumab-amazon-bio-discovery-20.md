@@ -1,5 +1,32 @@
 ---
-title: "AI 항체 개발 입문 — HER2·trastuzumab 사례로 이해하는 Amazon Bio Discovery (20분 발표 요약)"
+title: AI 항체 개발 입문 — HER2·trastuzumab 사례로 이해하는 Amazon Bio Discovery (20분 발표 요약)
+description: 'Amazon Bio Discovery: AI 항체 개발 입문 — HER2·trastuzumab 사례로 이해하는 Amazon Bio Discovery (20분 발표 요약) 관련 기술 자료입니다.'
+slug: /amazon-bio-discovery-ai/ai-her2trastuzumab-amazon-bio-discovery-20
+keywords:
+  - AI 항체 개발 입문 — HER2·trastuzumab 사례로 이해하는 Amazon Bio Discovery (20분 발표 요약)
+  - Amazon Bio Discovery
+tags:
+  - amazon-bio-discovery-ai
+customProps:
+  contentId: legacy-docs-amazon-bio-discovery-ai-ai-her2trastuzumab-amazon-bio-discovery-20
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon Bio Discovery
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AI 항체 개발 입문 — HER2·trastuzumab 사례로 이해하는 Amazon Bio Discovery (20분 발표 요약)

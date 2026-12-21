@@ -1,5 +1,41 @@
 ---
-title: "EFS vs FSx for Lustre 비교 분석 (실제 테스트 결과 포함)"
+title: EFS vs FSx for Lustre 비교 분석 (실제 테스트 결과 포함)
+description: 'AWS BLAST Performance Testing: EFS vs FSx for Lustre 비교 분석 (실제 테스트 결과 포함) 관련 기술 자료입니다.'
+slug: /aws-blast-performance-testing/efs-vs-fsx-for-lustre
+keywords:
+  - EFS vs FSx for Lustre 비교 분석 (실제 테스트 결과 포함)
+  - Amazon S3
+  - Amazon EC2
+  - AWS Batch
+  - Amazon FSx for Lustre
+  - Amazon ECS
+tags:
+  - aws-blast-performance-testing
+customProps:
+  contentId: legacy-docs-aws-blast-performance-testing-efs-vs-fsx-for-lustre
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS Batch
+    - Amazon FSx for Lustre
+    - Amazon ECS
+    - Amazon VPC
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # EFS vs FSx for Lustre 비교 분석 (실제 테스트 결과 포함)

@@ -1,6 +1,35 @@
 ---
-title: "워크플로·자동화"
-description: "분석 단계, 배치 실행과 배포 절차를 자동화하기 위한 AWS 가이드"
+title: 워크플로·자동화
+description: 분석 단계, 배치 실행과 배포 절차를 자동화하기 위한 AWS 가이드
+slug: /topics/workflows-automation
+keywords:
+  - 워크플로·자동화
+  - AWS Batch
+  - AWS HealthOmics
+tags:
+  - topics
+customProps:
+  contentId: legacy-docs-topics-workflows-automation
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - AWS Batch
+    - AWS HealthOmics
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 워크플로·자동화
