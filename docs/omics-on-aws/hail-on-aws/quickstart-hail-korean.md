@@ -42,14 +42,15 @@ customProps:
 
 # 스택 준비  
 
-1. AWS CLI credential을 준비하고 터미널에서 적용합니다.
+1. IAM 역할 또는 AWS IAM Identity Center를 쓰는 AWS CLI 프로필로 로그인하고 터미널에서 선택합니다. 장기 액세스 키는 내보내지 않습니다.
 
 ```bash
+aws sso login --profile <AWS_PROFILE>
+export AWS_PROFILE="<AWS_PROFILE>"
 export AWS_DEFAULT_REGION="us-east-1"
-export AWS_ACCESS_KEY_ID="{ACCESS_KEY}"
-export AWS_SECRET_ACCESS_KEY="{SECRET_ACCESS_KEY}"
-export AWS_SESSION_TOKEN="{SESSION_TOKEN}"
 ```
+
+`<AWS_PROFILE>`은 AWS CLI 설정에 있는 프로필 이름입니다. 조직에서 IAM Identity Center를 쓰지 않으면 `aws configure list-profiles`로 프로필 목록을 확인하고 IAM 역할을 맡는 프로필을 선택합니다.
 
 2. 이 CloudFormation 스택을 시작하려는 region에서 S3 버킷을 생성합니다.
 
