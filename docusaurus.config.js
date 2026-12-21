@@ -276,8 +276,8 @@ const config = {
         title: localeContent.navbarTitle,
         logo: {
           alt: localeContent.navbarTitle,
-          src: 'img/logo-light-mode.png',
-          srcDark: 'img/logo-dark-mode.png',
+          src: 'img/aws-logo-light.svg',
+          srcDark: 'img/aws-logo-dark.svg',
         },
         items: localeContent.navbarItems,
       },

@@ -1,11 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
 
-@font-face {
-  font-family: 'Amazon Ember';
-  src: url('https://m.media-amazon.com/images/S/sash/pDxWAF1pBB0dzGB.woff2') format('woff2');
-  font-display: swap;
-}
-
 /**
  * Any CSS included here will be global. The classic template
  * bundles Infima by default. Infima is a CSS framework designed to
@@ -22,7 +16,14 @@
   --ifm-color-primary-lighter: #2580c0;
   --ifm-color-primary-lightest: #2d96dd;
   --ifm-code-font-size: 95%;
-  --ifm-font-family-base: 'Amazon Ember', 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+  /* Ember Modern is the current AWS typeface. It is only named here: the font files are
+     not hosted in this repository, so browsers that have it installed use it and the rest
+     fall back to Noto Sans KR (loaded above), which also covers Korean text. */
+  --ifm-font-family-base: 'Ember Modern Text UI', 'Ember Modern Text', 'Amazon Ember',
+    'Noto Sans KR', -apple-system, system-ui, 'Apple SD Gothic Neo', sans-serif;
+  --ifm-heading-font-family: 'Ember Modern Display', 'Ember Modern Text UI',
+    'Ember Modern Text', 'Amazon Ember', 'Noto Sans KR', -apple-system, system-ui,
+    'Apple SD Gothic Neo', sans-serif;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
