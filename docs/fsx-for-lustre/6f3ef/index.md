@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: 모니터링
 description: 'FSx for Lustre: 모니터링 관련 기술 자료입니다.'
 slug: /fsx-for-lustre/6f3ef

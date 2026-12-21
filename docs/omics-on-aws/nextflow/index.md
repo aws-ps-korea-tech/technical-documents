@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: Nextflow
 description: 'Omics on AWS: Nextflow 관련 기술 자료입니다.'
 slug: /omics-on-aws/nextflow

@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: AWS HealthOmics
 description: 'Omics on AWS: AWS HealthOmics 관련 기술 자료입니다.'
 slug: /omics-on-aws/aws-healthomics/overview

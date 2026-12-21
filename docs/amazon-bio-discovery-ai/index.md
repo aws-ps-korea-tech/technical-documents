@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: Amazon Bio Discovery로 AI 항체 설계 시작하기
 description: 'Amazon Bio Discovery: Amazon Bio Discovery로 AI 항체 설계 시작하기 관련 기술 자료입니다.'
 slug: /amazon-bio-discovery-ai/overview

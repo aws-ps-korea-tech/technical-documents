@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: '[DRAFT] ISMS-P on AWS'
 description: 'ISMS-P on AWS: [DRAFT] ISMS-P on AWS 관련 기술 자료입니다.'
 slug: /draft-isms-p-on-aws

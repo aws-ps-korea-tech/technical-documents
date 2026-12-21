@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: Data Transfer
 description: 'Data Transfer: Data Transfer 관련 기술 자료입니다.'
 slug: /data-transfer

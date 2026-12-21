@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: Omics on AWS
 description: 'Omics on AWS: Omics on AWS 관련 기술 자료입니다.'
 slug: /omics-on-aws

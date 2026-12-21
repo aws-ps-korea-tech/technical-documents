@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: AWS Batch
 description: 'AWS Batch: AWS Batch 관련 기술 자료입니다.'
 slug: /aws-batch
