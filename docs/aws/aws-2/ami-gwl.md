@@ -1,6 +1,6 @@
 ---
 title: AMI로 쉽게 리눅스 머신 셋업하기
-description: 이제 앞 세션에서 만들어낸 AMI로 부터 새로운 인스턴스를 생성하는 방법을 배우겠습니다.
+description: '대학 고객을 위한 AWS 길라잡이: AMI로 쉽게 리눅스 머신 셋업하기 관련 기술 자료입니다.'
 slug: /aws/aws-2/ami-gwl
 keywords:
   - AMI로 쉽게 리눅스 머신 셋업하기

@@ -1,6 +1,6 @@
 ---
 title: 실습용 윈도우 EC2 인스턴스 자동화
-description: 실습용 윈도우 EC2 인스턴스 자동화
+description: '대학 고객을 위한 AWS 길라잡이: 실습용 윈도우 EC2 인스턴스 자동화 관련 기술 자료입니다.'
 slug: /aws/ec2/ec2-bck
 keywords:
   - 실습용 윈도우 EC2 인스턴스 자동화

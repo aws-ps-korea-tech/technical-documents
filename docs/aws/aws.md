@@ -1,6 +1,6 @@
 ---
 title: AWS 계정 안전하게 지키기
-description: AWS 계정 안전하게 지키기 관련 기술 자료입니다. 검토 전 기존 문서입니다.
+description: '대학 고객을 위한 AWS 길라잡이: AWS 계정 안전하게 지키기 관련 기술 자료입니다.'
 slug: /aws/account-security
 keywords:
   - AWS 계정 안전하게 지키기

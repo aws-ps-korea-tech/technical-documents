@@ -1,6 +1,6 @@
 ---
 title: EC2 종료와 볼륨 스냅샷 저장 (옵션)
-description: EC2 종료와 볼륨 스냅샷 저장 (옵션)
+description: '대학 고객을 위한 AWS 길라잡이: EC2 종료와 볼륨 스냅샷 저장 (옵션) 관련 기술 자료입니다.'
 slug: /aws/aws-2/ec2
 keywords:
   - EC2 종료와 볼륨 스냅샷 저장 (옵션)

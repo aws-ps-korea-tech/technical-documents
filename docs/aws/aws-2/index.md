@@ -1,6 +1,6 @@
 ---
 title: 연구자를 위한 AWS 학습 기초
-description: 연구자를 위한 AWS 학습 기초 관련 기술 자료입니다. 검토 전 기존 문서입니다.
+description: '대학 고객을 위한 AWS 길라잡이: 연구자를 위한 AWS 학습 기초 관련 기술 자료입니다.'
 slug: /aws/aws-2
 keywords:
   - 연구자를 위한 AWS 학습 기초

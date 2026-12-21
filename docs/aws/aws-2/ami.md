@@ -1,6 +1,6 @@
 ---
 title: 공유 AMI로부터 가상 머신 시작하기
-description: 공유 AMI로부터 가상 머신 시작하기
+description: '대학 고객을 위한 AWS 길라잡이: 공유 AMI로부터 가상 머신 시작하기 관련 기술 자료입니다.'
 slug: /aws/aws-2/ami
 keywords:
   - 공유 AMI로부터 가상 머신 시작하기

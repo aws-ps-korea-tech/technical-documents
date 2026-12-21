@@ -1,6 +1,6 @@
 ---
 title: Research and Engineering Studio on AWS
-description: Research and Engineering Studio on AWS
+description: '대학 고객을 위한 AWS 길라잡이: Research and Engineering Studio on AWS 관련 기술 자료입니다.'
 slug: /aws/aws-h9c/research-and-engineering-studio-on-aws
 keywords:
   - Research and Engineering Studio on AWS

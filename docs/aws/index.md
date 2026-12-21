@@ -1,6 +1,6 @@
 ---
 title: 대학 고객을 위한 AWS 길라잡이
-description: 대학 고객을 위한 AWS 길라잡이 관련 기술 자료입니다. 검토 전 기존 문서입니다.
+description: '대학 고객을 위한 AWS 길라잡이: 대학 고객을 위한 AWS 길라잡이 관련 기술 자료입니다.'
 slug: /aws
 keywords:
   - 대학 고객을 위한 AWS 길라잡이

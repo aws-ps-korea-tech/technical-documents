@@ -1,6 +1,6 @@
 ---
 title: Rstudio 실습환경 자동화 구성
-description: ℹ️ 정보 Amazon EC2의 Ubuntu 24버전 기준으로 아래 문서를 작성했습니다. 아래 내용은 시간이 지남에 따라 적절히 작동하지 않을 수 있으므로 필요한대로 수정하고 확인하는 것을 추천드립니다!
+description: '대학 고객을 위한 AWS 길라잡이: Rstudio 실습환경 자동화 구성 관련 기술 자료입니다.'
 slug: /aws/ec2/rstudio
 keywords:
   - Rstudio 실습환경 자동화 구성

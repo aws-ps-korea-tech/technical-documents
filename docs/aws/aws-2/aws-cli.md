@@ -1,6 +1,6 @@
 ---
 title: AWS CLI
-description: AWS CLI를 사용하면 명령줄을 사용하여 서비스를 관리하고 스크립트를 통해 서비스를 제어할 수 있습니다. 많은 사용자가 AWS CLI를 사용하여 일정 수준의 자동화를 수행합니다.
+description: '대학 고객을 위한 AWS 길라잡이: AWS CLI 관련 기술 자료입니다.'
 slug: /aws/aws-2/aws-cli
 keywords:
   - AWS CLI
