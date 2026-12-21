@@ -36,7 +36,7 @@ AWS 공공부문 고객과 파트너를 위한 공개 기술 가이드, 실습, 
 
 ## 로컬에서 실행하기
 
-Node.js 22(`.nvmrc` 기준)와 npm이 필요합니다.
+Node.js 24(`.nvmrc` 기준)와 npm이 필요합니다.
 
 ```bash
 npm ci

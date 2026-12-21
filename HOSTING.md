@@ -37,7 +37,7 @@
 
 ## Netlify
 
-- Netlify 사이트가 이 저장소에 Git으로 연결되어 있고, `netlify.toml`(`npm run build`, `build`, Node 22)을 사용합니다. PR마다 미리보기 배포가 만들어집니다.
+- Netlify 사이트가 이 저장소에 Git으로 연결되어 있고, `netlify.toml`(`npm run build`, `build`, Node 24)을 사용합니다. PR마다 미리보기 배포가 만들어집니다.
 - `DEPLOY_BASE_URL`을 설정하지 않으므로 루트(`/`)로 서빙합니다.
 - Netlify는 빌드 환경에 `DEPLOY_URL`을 배포마다 고유한 주소로 자동 설정합니다. 이 저장소도 같은 이름의 변수를 사이트 주소로 쓰기 때문에, Netlify 빌드의 canonical과 `og:url`은 `https://<배포 ID>--aws-ps-tech-docusaurus.netlify.app/...`를 가리킵니다.
 

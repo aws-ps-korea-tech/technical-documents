@@ -15,7 +15,7 @@
 
 - Git
 - GitHub CLI(`gh`)
-- Node.js 22 (`.nvmrc` 기준)
+- Node.js 24 (`.nvmrc` 기준)
 - npm
 
 ## 문서 유형

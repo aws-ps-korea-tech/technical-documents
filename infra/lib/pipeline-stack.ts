@@ -68,7 +68,7 @@ export class PipelineStack extends Stack {
         version: '0.2',
         phases: {
           install: {
-            'runtime-versions': { nodejs: '22' },
+            'runtime-versions': { nodejs: '24' },
             commands: ['npm ci --no-audit --no-fund'],
           },
           build: {
