@@ -8,3 +8,28 @@ updates:
       interval: weekly
     commit-message:
       prefix: "chore(actions)"
+
+  # Site dependencies (Docusaurus and its tooling).
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      docusaurus:
+        patterns:
+          - "@docusaurus/*"
+
+  # CDK app under infra/.
+  - package-ecosystem: npm
+    directory: /infra
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: "chore(infra-deps)"
+    groups:
+      aws-cdk:
+        patterns:
+          - "aws-cdk*"
+          - "constructs"
