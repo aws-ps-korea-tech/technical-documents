@@ -1,5 +1,41 @@
 ---
-title: "BLAST 검색 서비스를 AWS에 올리기 전에 답해야 할 5가지 질문: 백엔드 선택 가이드"
+title: 'BLAST 검색 서비스를 AWS에 올리기 전에 답해야 할 5가지 질문: 백엔드 선택 가이드'
+description: 'NCBI BLAST on AWS: BLAST 검색 서비스를 AWS에 올리기 전에 답해야 할 5가지 질문: 백엔드 선택 가이드 관련 기술 자료입니다.'
+slug: /ncbi-blast-on-aws/blast-aws-5
+keywords:
+  - 'BLAST 검색 서비스를 AWS에 올리기 전에 답해야 할 5가지 질문: 백엔드 선택 가이드'
+  - Amazon S3
+  - Amazon EC2
+  - AWS Batch
+  - AWS HealthOmics
+  - Amazon FSx for Lustre
+tags:
+  - ncbi-blast-on-aws
+customProps:
+  contentId: legacy-docs-ncbi-blast-on-aws-blast-aws-5
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS Batch
+    - AWS HealthOmics
+    - Amazon FSx for Lustre
+    - Amazon Bedrock
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # BLAST 검색 서비스를 AWS에 올리기 전에 답해야 할 5가지 질문: 백엔드 선택 가이드

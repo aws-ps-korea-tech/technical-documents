@@ -1,6 +1,39 @@
 ---
-title: "English resources"
-description: "Reviewed English technical guides for AWS public sector customers and partners"
+title: English resources
+description: Reviewed English technical guides for AWS public sector customers and partners
+slug: /english
+keywords:
+  - English resources
+  - Amazon S3
+  - AWS HealthOmics
+  - Amazon VPC
+  - Amazon Bio Discovery
+tags:
+  - english
+customProps:
+  contentId: legacy-docs-english-index
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: overview
+  level: beginner
+  awsServices:
+    - Amazon S3
+    - AWS HealthOmics
+    - Amazon VPC
+    - Amazon Bio Discovery
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # English resources

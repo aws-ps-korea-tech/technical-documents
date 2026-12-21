@@ -1,5 +1,41 @@
 ---
-title: "비용 분석 (Cost Analysis)"
+title: 비용 분석 (Cost Analysis)
+description: 'AWS BLAST Performance Testing: 비용 분석 (Cost Analysis) 관련 기술 자료입니다.'
+slug: /aws-blast-performance-testing/cost-analysis
+keywords:
+  - 비용 분석 (Cost Analysis)
+  - Amazon S3
+  - Amazon EC2
+  - AWS Batch
+  - AWS IAM
+  - Amazon CloudWatch
+tags:
+  - aws-blast-performance-testing
+customProps:
+  contentId: legacy-docs-aws-blast-performance-testing-cost-analysis
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: performance-cost
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS Batch
+    - AWS IAM
+    - Amazon CloudWatch
+    - AWS Key Management Service
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 비용 분석 (Cost Analysis)

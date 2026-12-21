@@ -1,6 +1,33 @@
 ---
-title: "AI·머신러닝"
-description: "공공부문과 연구 환경을 위한 생성형 AI, AI 에이전트 및 생명과학 AI 가이드"
+title: AI·머신러닝
+description: 공공부문과 연구 환경을 위한 생성형 AI, AI 에이전트 및 생명과학 AI 가이드
+slug: /topics/ai-ml
+keywords:
+  - AI·머신러닝
+  - Amazon Bio Discovery
+tags:
+  - topics
+customProps:
+  contentId: legacy-docs-topics-ai-ml
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon Bio Discovery
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AI·머신러닝

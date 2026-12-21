@@ -1,6 +1,33 @@
 ---
-title: "정부·공공기관"
-description: "정부와 공공기관을 위한 AWS 보안, 데이터, AI 및 애플리케이션 기술 가이드"
+title: 정부·공공기관
+description: 정부와 공공기관을 위한 AWS 보안, 데이터, AI 및 애플리케이션 기술 가이드
+slug: /sectors/government-public
+keywords:
+  - 정부·공공기관
+  - Amazon S3
+tags:
+  - sectors
+customProps:
+  contentId: legacy-docs-sectors-government-public
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 정부·공공기관

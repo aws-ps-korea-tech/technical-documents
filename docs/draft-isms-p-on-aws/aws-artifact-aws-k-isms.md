@@ -1,5 +1,35 @@
 ---
-title: "AWS Artifact로 AWS K-ISMS 인증서 받기"
+title: AWS Artifact로 AWS K-ISMS 인증서 받기
+description: 'ISMS-P on AWS: AWS Artifact로 AWS K-ISMS 인증서 받기 관련 기술 자료입니다.'
+slug: /draft-isms-p-on-aws/aws-artifact-aws-k-isms
+keywords:
+  - AWS Artifact로 AWS K-ISMS 인증서 받기
+  - AWS IAM
+  - AWS CloudTrail
+  - AWS CLI
+tags:
+  - draft-isms-p-on-aws
+customProps:
+  contentId: legacy-docs-draft-isms-p-on-aws-aws-artifact-aws-k-isms
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - AWS IAM
+    - AWS CloudTrail
+    - AWS CLI
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS Artifact로 AWS K-ISMS 인증서 받기

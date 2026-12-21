@@ -1,6 +1,41 @@
 ---
-title: "데이터·스토리지·전송"
-description: "공공부문과 연구 데이터를 저장, 처리 및 전달하기 위한 AWS 가이드"
+title: 데이터·스토리지·전송
+description: 공공부문과 연구 데이터를 저장, 처리 및 전달하기 위한 AWS 가이드
+slug: /topics/data-storage-transfer
+keywords:
+  - 데이터·스토리지·전송
+  - Amazon S3
+  - AWS HealthOmics
+  - Amazon FSx for Lustre
+  - Amazon CloudFront
+  - Amazon Elastic File System
+tags:
+  - topics
+customProps:
+  contentId: legacy-docs-topics-data-storage-transfer
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - AWS HealthOmics
+    - Amazon FSx for Lustre
+    - Amazon CloudFront
+    - Amazon Elastic File System
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 데이터·스토리지·전송

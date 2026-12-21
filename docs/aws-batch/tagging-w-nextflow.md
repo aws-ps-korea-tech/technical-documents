@@ -1,5 +1,34 @@
 ---
-title: "Tagging w/ Nextflow"
+title: Tagging w/ Nextflow
+description: 'AWS Batch: Tagging w/ Nextflow 관련 기술 자료입니다.'
+slug: /aws-batch/tagging-w-nextflow
+keywords:
+  - Tagging w/ Nextflow
+  - AWS Batch
+  - Amazon ECS
+tags:
+  - aws-batch
+customProps:
+  contentId: legacy-docs-aws-batch-tagging-w-nextflow
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - AWS Batch
+    - Amazon ECS
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Tagging w/ Nextflow

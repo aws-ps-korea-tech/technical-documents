@@ -1,5 +1,41 @@
 ---
-title: "Storage Browser for S3와 CloudFront 정액제로 수백 GB 유전체 데이터 배포 포털 만들기"
+title: Storage Browser for S3와 CloudFront 정액제로 수백 GB 유전체 데이터 배포 포털 만들기
+description: 'Genome Data Delivery Portal: Storage Browser for S3와 CloudFront 정액제로 수백 GB 유전체 데이터 배포 포털 만들기 관련 기술 자료입니다.'
+slug: /genome-data-delivery-portal-on-aws/storage-browser-for-s3-cloudfront-gb
+keywords:
+  - Storage Browser for S3와 CloudFront 정액제로 수백 GB 유전체 데이터 배포 포털 만들기
+  - Amazon S3
+  - Amazon Athena
+  - AWS Glue
+  - AWS Lambda
+  - AWS CloudFormation
+tags:
+  - genome-data-delivery-portal-on-aws
+customProps:
+  contentId: legacy-docs-genome-data-delivery-portal-on-aws-storage-browser-for-s3-cloudfront-gb
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - healthcare-life-sciences
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon Athena
+    - AWS Glue
+    - AWS Lambda
+    - AWS CloudFormation
+    - AWS IAM
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Storage Browser for S3와 CloudFront 정액제로 수백 GB 유전체 데이터 배포 포털 만들기

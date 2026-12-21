@@ -1,6 +1,35 @@
 ---
-title: "보안·규제 준수"
-description: "AWS 계정 보안, 공동 책임, 감사 자료와 규제 대상 시스템을 위한 가이드"
+title: 보안·규제 준수
+description: AWS 계정 보안, 공동 책임, 감사 자료와 규제 대상 시스템을 위한 가이드
+slug: /topics/security-compliance
+keywords:
+  - 보안·규제 준수
+  - AWS CloudTrail
+  - AWS Config
+tags:
+  - topics
+customProps:
+  contentId: legacy-docs-topics-security-compliance
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+    - education-research
+    - healthcare-life-sciences
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - AWS CloudTrail
+    - AWS Config
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 보안·규제 준수

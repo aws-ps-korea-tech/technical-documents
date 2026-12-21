@@ -1,5 +1,40 @@
 ---
-title: "AI 에이전트에게 \"내 기억\"을 달아주기 — GBrain을 AWS에 프라이빗하게 배포하고 노트북에서 쓰는 법"
+title: AI 에이전트에게 "내 기억"을 달아주기 — GBrain을 AWS에 프라이빗하게 배포하고 노트북에서 쓰는 법
+description: 'AI Agent Memory on AWS: AI 에이전트에게 ”내 기억”을 달아주기 — GBrain을 AWS에 프라이빗하게 배포하고 노트북에서 쓰는 법 관련 기술 자료입니다.'
+slug: /ai-agent-memory-on-aws/ai-gbrain-aws
+keywords:
+  - AI 에이전트에게 "내 기억"을 달아주기 — GBrain을 AWS에 프라이빗하게 배포하고 노트북에서 쓰는 법
+  - Amazon S3
+  - Amazon Bedrock
+  - Amazon ECS
+  - AWS Lambda
+  - AWS CloudFormation
+tags:
+  - ai-agent-memory-on-aws
+customProps:
+  contentId: legacy-docs-ai-agent-memory-on-aws-ai-gbrain-aws
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon Bedrock
+    - Amazon ECS
+    - AWS Lambda
+    - AWS CloudFormation
+    - AWS IAM
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AI 에이전트에게 "내 기억"을 달아주기 — GBrain을 AWS에 프라이빗하게 배포하고 노트북에서 쓰는 법

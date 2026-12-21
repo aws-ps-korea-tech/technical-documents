@@ -1,5 +1,40 @@
 ---
-title: "보안 솔루션 항목별 AWS 대응 방안"
+title: 보안 솔루션 항목별 AWS 대응 방안
+description: 'ISMS-P on AWS: 보안 솔루션 항목별 AWS 대응 방안 관련 기술 자료입니다.'
+slug: /draft-isms-p-on-aws/aws
+keywords:
+  - 보안 솔루션 항목별 AWS 대응 방안
+  - Amazon S3
+  - Amazon EC2
+  - AWS Lambda
+  - AWS IAM
+  - Amazon VPC
+tags:
+  - draft-isms-p-on-aws
+customProps:
+  contentId: legacy-docs-draft-isms-p-on-aws-aws
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - government-public
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS Lambda
+    - AWS IAM
+    - Amazon VPC
+    - Amazon CloudWatch
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 보안 솔루션 항목별 AWS 대응 방안

@@ -1,5 +1,40 @@
 ---
-title: "[DRAFT] \"결정 모델(System One)\"을 AWS에서 쓰는 방법 — 자체 호스팅 결정 모델 vs Amazon Bedrock Claude 5.5, 서울 리전 실측"
+title: '[DRAFT] "결정 모델(System One)"을 AWS에서 쓰는 방법 — 자체 호스팅 결정 모델 vs Amazon Bedrock Claude 5.5, 서울 리전 실측'
+description: 'Decision Models on AWS: [DRAFT] ”결정 모델(System One)”을 AWS에서 쓰는 방법 — 자체 호스팅 결정 모델 vs Amazon Bedrock Claude 5.5, 서울 리전 실측 관련 기술 자료입니다.'
+slug: /decision-models-on-aws/draft-system-one-aws-vs-amazon-bedrock-claude-55
+keywords:
+  - '[DRAFT] "결정 모델(System One)"을 AWS에서 쓰는 방법 — 자체 호스팅 결정 모델 vs Amazon Bedrock Claude 5.5, 서울 리전 실측'
+  - Amazon S3
+  - Amazon EC2
+  - Amazon SageMaker
+  - Amazon Bedrock
+  - AWS CloudFormation
+tags:
+  - decision-models-on-aws
+customProps:
+  contentId: legacy-docs-decision-models-on-aws-draft-system-one-aws-vs-amazon-bedrock-claude-55
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - Amazon SageMaker
+    - Amazon Bedrock
+    - AWS CloudFormation
+    - AWS IAM
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # [DRAFT] "결정 모델(System One)"을 AWS에서 쓰는 방법 — 자체 호스팅 결정 모델 vs Amazon Bedrock Claude 5.5, 서울 리전 실측
