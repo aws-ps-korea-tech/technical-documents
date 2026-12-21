@@ -41,6 +41,10 @@ export class SiteStack extends Stack {
       enforceSSL: true,
       objectOwnership: s3.ObjectOwnership.BUCKET_OWNER_ENFORCED,
       removalPolicy: RemovalPolicy.RETAIN,
+      // Keeps the previous copy of every file so a bad deploy or overwrite can be undone.
+      // Old copies expire after 30 days, so the extra storage stays close to zero.
+      versioned: true,
+      lifecycleRules: [{ noncurrentVersionExpiration: Duration.days(30), expiredObjectDeleteMarker: true }],
     });
 
     const redirects = fs.readFileSync(path.join(__dirname, '../../static/_redirects'), 'utf8');
