@@ -118,7 +118,7 @@ customProps:
 - `lastReviewed`에는 실제 기술 검토를 마친 날짜를 `YYYY-MM-DD`로 기록합니다.
 - 작성 중에는 `draft: true`와 `publicationStatus: draft`를 함께 둡니다.
 - 발행할 때 `draft: true`를 제거하고 `publicationStatus: published`로 변경합니다.
-- `slug`에는 한글을 쓸 수 있습니다. 이미 공개된 주소를 유지하기 위한 것이므로 새 문서는 영문 소문자 slug를 권장합니다.
+- 새 문서의 `slug`는 영문 소문자, 숫자, 하이픈만 사용합니다. 검토 전 기존 문서(아래 참고)는 이미 공개된 주소를 유지하기 위해 한글 등 다른 글자를 쓸 수 있습니다.
 
 ### 검토 전 기존 문서
 

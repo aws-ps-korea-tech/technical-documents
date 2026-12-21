@@ -19,7 +19,7 @@
     },
     "slug": {
       "type": "string",
-      "pattern": "^/[\\p{Ll}\\p{Lo}\\p{N}][\\p{Ll}\\p{Lo}\\p{N}/_-]*$"
+      "description": "New documents use lowercase ASCII, numbers and hyphens. Documents marked legacyUnreviewed keep their published URL, which may contain Korean or other characters."
     },
     "keywords": {
       "type": "array",
@@ -160,5 +160,28 @@
       ]
     }
   },
+  "allOf": [
+    {
+      "if": {
+        "required": ["customProps"],
+        "properties": {
+          "customProps": {
+            "required": ["legacyUnreviewed"],
+            "properties": {"legacyUnreviewed": {"const": true}}
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "slug": {"pattern": "^/[\\p{L}\\p{N}][\\p{L}\\p{N}/_.-]*$"}
+        }
+      },
+      "else": {
+        "properties": {
+          "slug": {"pattern": "^/[a-z0-9][a-z0-9/-]*$"}
+        }
+      }
+    }
+  ],
   "additionalProperties": true
 }
