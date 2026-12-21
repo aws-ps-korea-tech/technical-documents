@@ -1,5 +1,31 @@
 ---
-title: "Cloud9"
+title: Cloud9
+description: AWS Cloud9는 코드 편집기, 디버거, 터미널이 있는 통합 개발 환경(IDE)입니다. 클라우드에서 가상 서버를 제공하는 웹 서비스인 Amazon Elastic Compute Cloud(EC2)에서 실행됩니다. Cloud9은 EC2 인스턴스의 시작과 종료를 처리하므로 사용자가 직접 할 필요가 없습니다.
+slug: /aws/aws-2/cloud9
+keywords:
+  - Cloud9
+  - Amazon EC2
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-2-cloud9
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Cloud9

@@ -1,5 +1,30 @@
 ---
-title: "Amazon Lightsail for Research"
+title: Amazon Lightsail for Research
+description: Amazon Lightsail for Research
+slug: /aws/aws-h9c/amazon-lightsail-for-research
+keywords:
+  - Amazon Lightsail for Research
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-h9c-amazon-lightsail-for-research
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - AWS
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Amazon Lightsail for Research

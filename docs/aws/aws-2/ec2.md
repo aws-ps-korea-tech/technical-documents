@@ -1,5 +1,31 @@
 ---
-title: "EC2 종료와 볼륨 스냅샷 저장 (옵션)"
+title: EC2 종료와 볼륨 스냅샷 저장 (옵션)
+description: EC2 종료와 볼륨 스냅샷 저장 (옵션)
+slug: /aws/aws-2/ec2
+keywords:
+  - EC2 종료와 볼륨 스냅샷 저장 (옵션)
+  - Amazon EC2
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-2-ec2
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # EC2 종료와 볼륨 스냅샷 저장 (옵션)

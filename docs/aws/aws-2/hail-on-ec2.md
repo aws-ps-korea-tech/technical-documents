@@ -1,5 +1,31 @@
 ---
-title: "Hail on EC2 (옵션)"
+title: Hail on EC2 (옵션)
+description: ✅ 참고 앞에서 배운 것들을 토대로 새로운 EC2를 생성하고 접속한 뒤 오픈소스 프로그램인 Hail 을 설치 및 사용해 봅시다.
+slug: /aws/aws-2/hail-on-ec2
+keywords:
+  - Hail on EC2 (옵션)
+  - Amazon EC2
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-2-hail-on-ec2
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Hail on EC2 (옵션)

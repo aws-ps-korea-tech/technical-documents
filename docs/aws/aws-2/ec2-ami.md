@@ -1,5 +1,31 @@
 ---
-title: "EC2로부터 이미지 (AMI) 생성"
+title: EC2로부터 이미지 (AMI) 생성
+description: 이제 실행 중인 인스턴스를 중지하겠습니다. 계속 진행하기 전에 실행 중인 애플리케이션을 모두 중지하고 데이터가 저장되어 있는지 확인하는 것이 좋습니다. 인스턴스를 중지하는 것은 컴퓨터/서버를 끄는 것과 같습니다.
+slug: /aws/aws-2/ec2-ami
+keywords:
+  - EC2로부터 이미지 (AMI) 생성
+  - Amazon EC2
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-2-ec2-ami
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # EC2로부터 이미지 (AMI) 생성

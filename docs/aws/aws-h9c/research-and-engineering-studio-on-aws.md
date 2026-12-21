@@ -1,5 +1,30 @@
 ---
-title: "Research and Engineering Studio on AWS"
+title: Research and Engineering Studio on AWS
+description: Research and Engineering Studio on AWS
+slug: /aws/aws-h9c/research-and-engineering-studio-on-aws
+keywords:
+  - Research and Engineering Studio on AWS
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-h9c-research-and-engineering-studio-on-aws
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - AWS
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # Research and Engineering Studio on AWS

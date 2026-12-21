@@ -1,5 +1,36 @@
 ---
-title: "AWS CLI"
+title: AWS CLI
+description: AWS CLI를 사용하면 명령줄을 사용하여 서비스를 관리하고 스크립트를 통해 서비스를 제어할 수 있습니다. 많은 사용자가 AWS CLI를 사용하여 일정 수준의 자동화를 수행합니다.
+slug: /aws/aws-2/aws-cli
+keywords:
+  - AWS CLI
+  - Amazon S3
+  - Amazon EC2
+  - AWS IAM
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-aws-2-aws-cli
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: reference
+  level: intermediate
+  awsServices:
+    - Amazon S3
+    - Amazon EC2
+    - AWS IAM
+    - AWS CLI
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # AWS CLI

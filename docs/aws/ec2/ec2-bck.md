@@ -1,5 +1,33 @@
 ---
-title: "실습용 윈도우 EC2 인스턴스 자동화"
+title: 실습용 윈도우 EC2 인스턴스 자동화
+description: 실습용 윈도우 EC2 인스턴스 자동화
+slug: /aws/ec2/ec2-bck
+keywords:
+  - 실습용 윈도우 EC2 인스턴스 자동화
+  - Amazon EC2
+  - AWS CLI
+tags:
+  - aws
+customProps:
+  contentId: legacy-docs-aws-ec2-ec2-bck
+  locale: ko
+  sourceLocale: ko
+  publicationStatus: published
+  translationStatus: source
+  sectors:
+    - education-research
+  audiences:
+    - customer
+    - builder
+  contentType: hands-on
+  level: intermediate
+  awsServices:
+    - Amazon EC2
+    - AWS CLI
+  maintainers:
+    - froguin
+  lastReviewed: null
+  legacyUnreviewed: true
 ---
 
 # 실습용 윈도우 EC2 인스턴스 자동화
