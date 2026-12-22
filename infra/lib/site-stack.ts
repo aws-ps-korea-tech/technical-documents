@@ -2,8 +2,6 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { CfnOutput, CfnResource, Duration, RemovalPolicy, Stack, StackProps } from 'aws-cdk-lib';
 import * as cloudfront from 'aws-cdk-lib/aws-cloudfront';
-import * as iam from 'aws-cdk-lib/aws-iam';
-import * as logs from 'aws-cdk-lib/aws-logs';
 import * as origins from 'aws-cdk-lib/aws-cloudfront-origins';
 import * as s3 from 'aws-cdk-lib/aws-s3';
 import * as wafv2 from 'aws-cdk-lib/aws-wafv2';
@@ -26,7 +24,7 @@ export const SITE_FUNCTION_NAME = 'aws-ps-tech-docs-viewer-request';
  * aws-ps-tech.kr cutover (remove the aliases from the Lightsail distribution first).
  *
  * Kept within the flat-rate Free plan limits: AWS managed cache policy, no custom
- * response-header policy, no real-time logs (standard logs v2 go to S3), WAF web ACL (required by the plan) with
+ * response-header policy, no real-time logs, WAF web ACL (required by the plan) with
  * 2 managed rules and 1 rate-limit rule (Free allows 5), CloudFront Functions for edge logic.
  */
 export class SiteStack extends Stack {
@@ -96,44 +94,6 @@ export class SiteStack extends Stack {
       })),
     });
 
-    // CloudFront standard logging (v2): access logs go to a private bucket in this Region
-    // and expire after 30 days. Delivered as JSON (Parquet is billed separately).
-    const logBucket = new s3.Bucket(this, 'AccessLogBucket', {
-      blockPublicAccess: s3.BlockPublicAccess.BLOCK_ALL,
-      encryption: s3.BucketEncryption.S3_MANAGED,
-      enforceSSL: true,
-      objectOwnership: s3.ObjectOwnership.BUCKET_OWNER_ENFORCED,
-      removalPolicy: RemovalPolicy.RETAIN,
-      lifecycleRules: [{ expiration: Duration.days(30) }],
-    });
-    const deliverySourceArn = `arn:aws:logs:${this.region}:${this.account}:delivery-source:*`;
-    const logWritePolicy = logBucket.addToResourcePolicy(new iam.PolicyStatement({
-      sid: 'AWSLogDeliveryWrite',
-      principals: [new iam.ServicePrincipal('delivery.logs.amazonaws.com')],
-      actions: ['s3:PutObject'],
-      resources: [logBucket.arnForObjects('*')],
-      conditions: {
-        StringEquals: { 's3:x-amz-acl': 'bucket-owner-full-control', 'aws:SourceAccount': this.account },
-        ArnLike: { 'aws:SourceArn': deliverySourceArn },
-      },
-    }));
-    const logSource = new logs.CfnDeliverySource(this, 'AccessLogSource', {
-      name: 'aws-ps-tech-docs-cf-access-logs',
-      logType: 'ACCESS_LOGS',
-      resourceArn: `arn:aws:cloudfront::${this.account}:distribution/${this.distribution.distributionId}`,
-    });
-    const logDestination = new logs.CfnDeliveryDestination(this, 'AccessLogDestination', {
-      name: 'aws-ps-tech-docs-cf-access-logs-s3',
-      deliveryDestinationType: 'S3',
-      destinationResourceArn: logBucket.bucketArn,
-      outputFormat: 'json',
-    });
-    const logDelivery = new logs.CfnDelivery(this, 'AccessLogDelivery', {
-      deliverySourceName: logSource.ref,
-      deliveryDestinationArn: logDestination.attrArn,
-    });
-    if (logWritePolicy.policyDependable) logDelivery.node.addDependency(logWritePolicy.policyDependable);
-
     if (props.freePlan) {
       // CloudFront flat-rate pricing plan, Free tier (max 3 per account; tier changes are
       // rejected by CloudFormation, so upgrading is done in the console).
@@ -154,7 +114,6 @@ export class SiteStack extends Stack {
     new CfnOutput(this, 'DistributionId', { value: this.distribution.distributionId });
     new CfnOutput(this, 'DistributionDomain', { value: this.distribution.distributionDomainName });
     new CfnOutput(this, 'FunctionName', { value: SITE_FUNCTION_NAME });
-    new CfnOutput(this, 'AccessLogBucketName', { value: logBucket.bucketName });
   }
 }
 
