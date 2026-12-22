@@ -1,0 +1,34 @@
+name: 문서 질문 / Question about a document
+description: 기술 가이드 내용에 대해 질문하거나 오류를 알려 주세요. Ask about a guide or report a mistake.
+title: "[질문] "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 저장소와 이슈는 모두 공개됩니다. 고객 이름, 개인정보, AWS 계정 ID, 리소스 ID, 자격 증명, 내부 정보를 적지 마세요. AWS 서비스 장애나 계정 문제는 [AWS Support](https://aws.amazon.com/support/)로 문의해 주세요.
+
+        This repository and its issues are public. Do not include customer names, personal data, AWS account IDs, resource IDs, credentials or internal information. For AWS service or account problems, contact [AWS Support](https://aws.amazon.com/support/).
+  - type: input
+    id: page
+    attributes:
+      label: 문서 주소 / Page URL
+      description: 질문하려는 문서의 주소입니다. The address of the page you are asking about.
+      placeholder: https://aws-ps-korea-tech.github.io/technical-documents/...
+    validations:
+      required: false
+  - type: textarea
+    id: question
+    attributes:
+      label: 질문 또는 내용 / Question or details
+      description: 무엇을 하려고 했는지, 무엇이 막혔는지 적어 주세요. What you tried and where you got stuck.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: 공개 확인 / Public content check
+      options:
+        - label: 이 이슈에 비공개 정보나 자격 증명이 없음을 확인했습니다. I confirm this issue has no private information or credentials.
+          required: true
