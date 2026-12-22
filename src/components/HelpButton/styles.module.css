@@ -27,6 +27,16 @@
   background: var(--ifm-color-primary-dark);
 }
 
+/* The dark theme's primary color is light, so white text on it fails WCAG AA.
+   #1b70af (dark primary-darkest) keeps white text at about 5.3:1. */
+[data-theme='dark'] .toggle {
+  background: var(--ifm-color-primary-darkest);
+}
+
+[data-theme='dark'] .toggle:hover {
+  background: #164c75;
+}
+
 .toggle:focus-visible,
 .item:focus-visible {
   outline: 3px solid var(--ifm-color-primary-lightest);
