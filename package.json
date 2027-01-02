@@ -34,7 +34,7 @@
     "@docusaurus/module-type-aliases": "^3.10.2",
     "@docusaurus/tsconfig": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
-    "ajv": "^8.17.1",
+    "ajv": "^8.21.0",
     "gray-matter": "^4.0.3"
   },
   "browserslist": {
